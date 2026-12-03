@@ -1,0 +1,1007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="tag_steps" translatable="false">Steps: %1$s</string>
+    <string name="tag_cfg" translatable="false">CFG: %1$s</string>
+    <string name="tag_denoising" translatable="false">Denoising: %1$s</string>
+
+    <string name="empty">Empty</string>
+    <string name="language">English</string>
+    <string name="locale">en</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="delete">Delete</string>
+    <string name="download">Download</string>
+    <string name="width">Width</string>
+    <string name="height">Height</string>
+    <string name="browse">Browse</string>
+    <string name="apply">Apply</string>
+    <string name="close">Close</string>
+    <string name="next">Next</string>
+    <string name="success">✅ Success</string>
+    <string name="failure">❌ Failure</string>
+
+    <string name="gallery_grid_spacious">Spacious</string>
+    <string name="gallery_grid_balanced">Balanced</string>
+    <string name="gallery_grid_compact">Compact</string>
+    <string name="gallery_grid_dense">Dense</string>
+
+    <string name="version">Version %1$s</string>
+    <string name="settings_footer_developed_by">Developed by Moroz Inc.</string>
+
+    <string name="splash_status_initializing">Initializing…</string>
+    <string name="splash_status_fetching">Fetching data…</string>
+    <string name="splash_status_launching">Launching application!</string>
+
+    <string name="local_no_img2img_support_title">Not available</string>
+    <string name="local_no_img2img_support_sub_title">Image to Image mode is not available in case you are using your local phone resources to generate images.</string>
+    <string name="local_no_img2img_support_sub_title_2">You can switch to server based generation in Configuration settings to use Image to Image mode.</string>
+
+    <string name="openai_no_img2img_support_sub_title">Image to Image mode is not supported by OpenAI image generation in this app.</string>
+    <string name="openai_no_img2img_support_sub_title_2">Switch to a server-based provider in Configuration settings to use Image to Image mode.</string>
+
+    <string name="action_generate">Imagine</string>
+    <string name="action_export">Export</string>
+    <string name="action_delete_image">Delete image</string>
+    <string name="action_select">Select</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_setup">Setup</string>
+    <string name="action_share_image">Share image</string>
+    <string name="action_share_prompt">Share</string>
+    <string name="action_send_to_txt2img">Use in txt2img</string>
+    <string name="action_send_to_img2img">Use in img2img</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_update">Update</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_draw">Draw</string>
+    <string name="action_options_show">Show advanced options</string>
+    <string name="action_options_hide">Hide advanced options</string>
+    <string name="action_image_picker_gallery">Choose photo</string>
+    <string name="action_image_picker_camera">Take new photo</string>
+    <string name="action_image_picker_random">Random image</string>
+    <string name="action_change_configuration">Change configuration</string>
+    <string name="action_back">Back</string>
+    <string name="action_menu">Menu</string>
+    <string name="action_copy">Copy</string>
+    <string name="message_text_copied">Copied</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_install_instructions">Install</string>
+    <string name="action_swap_dimensions">Swap width and height</string>
+    <string name="action_aspect_ratio">Aspect ratio</string>
+    <string name="action_scroll_to_top">Scroll to top</string>
+    <string name="action_scroll_to_bottom">Scroll to bottom</string>
+    <string name="action_send">Send</string>
+    <string name="action_done">Done</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_show_password">Show password</string>
+    <string name="action_hide_password">Hide password</string>
+    <string name="message_image_saved">Image saved</string>
+    <string name="message_share_sheet_opened">Share sheet opened</string>
+    <string name="message_image_saving">Saving</string>
+    <string name="message_image_sharing">Sharing</string>
+    <string name="message_image_data_received">Image data received</string>
+    <string name="message_image_unavailable">Image unavailable</string>
+    <string name="title_generation_results">Results</string>
+    <string name="title_provider">Provider</string>
+    <string name="title_lora_item">LoRA %1$s</string>
+    <string name="label_alias">Alias: %1$s</string>
+    <string name="generation_result_meta">%1$sx%2$s | %3$s steps</string>
+    <string name="history_result_meta">%1$sx%2$s | %3$s steps | cfg %4$s</string>
+    <string name="error_image_picking_unavailable">Image picking is unavailable on this platform.</string>
+    <string name="error_image_saving_unavailable">Saving generated images is unavailable on this platform.</string>
+    <string name="error_image_sharing_unavailable">Sharing generated images is unavailable on this platform.</string>
+    <string name="error_unable_to_save_image">Unable to save image.</string>
+    <string name="error_unable_to_share_image">Unable to share image.</string>
+    <string name="error_img2img_openai_unsupported">Image-to-image is not supported by OpenAI in this app.</string>
+    <string name="error_img2img_local_android_only">Local Diffusion image-to-image is unavailable on this device.</string>
+    <string name="error_img2img_select_input">Select an input image first.</string>
+    <string name="error_generation_out_of_memory">Server ran out of GPU memory. Reduce image size, Hires scale/steps, or disable Hires.Fix.</string>
+    <string name="error_source_android_only">This provider is unavailable on this device.</string>
+    <string name="error_source_img2img_unsupported">This provider does not support image-to-image here.</string>
+    <string name="setup_localhost_url_title">Localhost URL</string>
+    <string name="setup_localhost_url_text">This address points to the current device. Continue only if the server is reachable from this platform.</string>
+    <string name="srv_step_1">Set provider</string>
+    <string name="srv_step_2">Configure</string>
+
+    <string name="srv_type_own" translatable="false">Automatic 1111</string>
+    <string name="srv_type_own_short" translatable="false">A1111</string>
+    <string name="srv_type_horde" translatable="false">Horde AI Cloud</string>
+    <string name="srv_type_horde_short" translatable="false">Horde</string>
+    <string name="srv_type_local" translatable="false">Local Diffusion Microsoft ONNX (Beta)</string>
+    <string name="srv_type_local_short" translatable="false">ONNX</string>
+    <string name="srv_type_media_pipe" translatable="false">Local Diffusion Google AI MediaPipe (Beta)</string>
+    <string name="srv_type_media_pipe_short" translatable="false">MediaPipe</string>
+    <string name="srv_type_sdxl" translatable="false">Local Diffusion stable-diffusion.cpp SDXL (Experimental)</string>
+    <string name="srv_type_sdxl_short" translatable="false">SDXL</string>
+    <string name="srv_type_bonsai" translatable="false">Silicon Diffusion PrismML Bonsai</string>
+    <string name="srv_type_bonsai_android" translatable="false">Local Diffusion PrismML Bonsai</string>
+    <string name="srv_type_bonsai_short" translatable="false">Bonsai</string>
+    <string name="srv_type_hugging_face" translatable="false">Hugging Face Inference</string>
+    <string name="srv_type_hugging_face_short" translatable="false">HuggingFace</string>
+    <string name="srv_type_open_ai" translatable="false">OpenAI API</string>
+    <string name="srv_type_stability_ai" translatable="false">Stability AI</string>
+    <string name="srv_type_fal_ai" translatable="false">Fal.ai</string>
+    <string name="srv_type_arli_ai" translatable="false">ArliAI</string>
+    <string name="srv_type_swarm_ui" translatable="false">Swarm UI</string>
+
+    <string name="hint_prompt">Prompt</string>
+    <string name="hint_prompt_negative">Negative prompt</string>
+    <string name="placeholder_prompt">Type your prompt</string>
+    <string name="placeholder_negative_prompt">Describe what to avoid</string>
+    <string name="placeholder_pixels">Pixels</string>
+    <string name="placeholder_seed">Random seed</string>
+    <string name="placeholder_number">Enter a value</string>
+    <string name="placeholder_folder_path">Enter a folder path</string>
+    <string name="placeholder_tag">Enter a tag</string>
+    <string name="placeholder_report_details">Describe the issue</string>
+    <string name="placeholder_login">Enter your username</string>
+    <string name="placeholder_password">Enter your password</string>
+    <string name="placeholder_api_key">Enter your API key</string>
+    <string name="hint_zoom">Zoom: %1$sx</string>
+    <string name="hint_sampling_steps">Sampling steps: %1$s</string>
+    <string name="hint_batch">Batch: %1$s</string>
+    <string name="hint_batch_tag">Batch</string>
+    <string name="hint_multiple_models">Multiple Models</string>
+    <string name="hint_offline_generation">Offline generation</string>
+    <string name="hint_own_server">Own Server</string>
+    <string name="provider_search_hint">Search providers</string>
+    <string name="provider_filter_type_all">All</string>
+    <string name="provider_filter_type_self_hosted">Self-hosted</string>
+    <string name="provider_filter_type_cloud">Cloud</string>
+    <string name="provider_filter_type_local">Local</string>
+    <string name="provider_filter_readiness">Readiness</string>
+    <string name="provider_filter_tags">Tags</string>
+    <string name="provider_no_results">No providers match these filters.</string>
+    <string name="provider_options_title">Provider options</string>
+    <string name="provider_action_filters">Filters</string>
+    <string name="provider_action_sort">Sort</string>
+    <string name="provider_sort_title">Sort</string>
+    <string name="provider_sort_default">Default</string>
+    <string name="provider_sort_recent">Recently updated</string>
+    <string name="provider_sort_oldest">Least recently updated</string>
+    <string name="provider_readiness_experimental">Experimental</string>
+    <string name="provider_readiness_alpha">Alpha</string>
+    <string name="provider_readiness_beta">Beta</string>
+    <string name="provider_readiness_stable">Stable</string>
+    <string name="provider_version">%1$s</string>
+    <string name="provider_tag_text_to_image">Text to image</string>
+    <string name="provider_tag_image_to_image">Image to image</string>
+    <string name="provider_tag_own_server">Own server</string>
+    <string name="provider_tag_lora">LoRA</string>
+    <string name="provider_tag_textual_inversion">Textual inversion</string>
+    <string name="provider_tag_hypernetworks">Hypernetworks</string>
+    <string name="provider_tag_batch">Batch</string>
+    <string name="provider_tag_multiple_models">Multiple models</string>
+    <string name="provider_tag_offline">Offline</string>
+    <string name="hint_cfg_scale">CFG Scale: %1$s</string>
+    <string name="hint_sampler">Sampling method</string>
+    <string name="hint_scheduler">Scheduler</string>
+    <string name="hint_forge_modules">Forge modules</string>
+    <string name="hint_style_preset">Style preset</string>
+    <string name="hint_clip_guidance_preset">Clip guidance preset</string>
+    <string name="hint_restore_faces">Restore faces</string>
+    <string name="hint_hires_enabled">Hires fix</string>
+    <string name="hint_hires_upscaler">Hires upscaler</string>
+    <string name="hint_hires_scale">Hires scale: %1$s</string>
+    <string name="hint_hires_steps">Hires steps: %1$s</string>
+    <string name="hint_hires_denoising">Hires denoising: %1$s</string>
+    <string name="hint_adetailer_enabled">ADetailer</string>
+    <string name="hint_adetailer_model">ADetailer model</string>
+    <string name="hint_adetailer_confidence">ADetailer confidence: %1$s</string>
+    <string name="hint_adetailer_denoising">ADetailer denoising: %1$s</string>
+    <string name="hint_adetailer_not_installed">ADetailer is not installed</string>
+    <string name="hint_seed">Seed</string>
+    <string name="hint_sub_seed">Variation seed</string>
+    <string name="hint_nsfw">Allow NSFW</string>
+    <string name="hint_sub_seed_strength">Variation strength: %1$s</string>
+    <string name="hint_denoising_strength">Denoising Strength: %1$s</string>
+    <string name="hint_server_url">Server URL</string>
+    <string name="hint_sd_model">SD Model</string>
+    <string name="hint_login">Login</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_model_open_ai">OpenAI model</string>
+    <string name="hint_image_size">Image size</string>
+    <string name="hint_fal_ai_endpoint">Fal.ai endpoint</string>
+    <string name="hint_fal_ai_acceleration">Acceleration</string>
+    <string name="hint_sdxl_backend">Runtime backend</string>
+    <string name="hint_bonsai_backend">Runtime backend</string>
+    <string name="hint_fal_ai_sync_mode">Sync mode</string>
+    <string name="title_input_image">Input image</string>
+    <string name="hint_quality">Quality</string>
+    <string name="hint_style">Style</string>
+    <string name="hint_tag">Tag</string>
+    <string name="hint_hypernet" translatable="false">Nypernetwork</string>
+    <string name="hint_value">Value</string>
+    <string name="hint_mask_blur">Mask blur: %1$s</string>
+    <string name="hint_only_masked_padding">Only masked padding: %1$s px</string>
+    <string name="hint_mask_mode">Mask mode</string>
+    <string name="hint_mask_content">Masked content</string>
+    <string name="hint_in_paint_area">Inpaint area</string>
+    <string name="hint_autodetect">Detect automatically</string>
+
+    <string name="auth_title">Authorization</string>
+    <string name="auth_anonymous">Anonymous</string>
+    <string name="auth_http_basic">HTTP Basic</string>
+
+    <string name="hint_server_setup_title">Provide your AUTOMATIC1111 WebUI URL</string>
+    <string name="hint_server_setup_sub_title">AUTOMATIC1111 is a web interface for AI image generation, built with Gradio.</string>
+    <string name="hint_valid_urls">Here are the examples of server URLs:\n• http://192.168.0.2:%1$s\n• http://yourdomain.com:%1$s\n• https://yourdomain.com</string>
+    <string name="hint_demo_mode">This mode allows you to test the application behavior, even if you don\'t have an AUTOMATIC1111 WebUI server.\n\nIn demo mode app ignores user prompt, does not use AI server, and returns some mock images.</string>
+    <string name="hint_args_warning" tools:ignore="TypographyDashes,Typos">Before connecting ensure that:\n• you are running AUTOMATIC1111 WebUI with flags --api --listen\n• your firewall is not blocking 7860 port\n• phone is on the same WiFi with your PC</string>
+    <string name="hint_args_swarm_ui_warning" tools:ignore="TypographyDashes,Typos">Before connecting ensure that:\n• your firewall is not blocking 7801 port\n• phone is on the same WiFi with your PC</string>
+
+    <string name="hint_server_horde_title">Horde AI Cloud</string>
+    <string name="hint_server_horde_sub_title">Horde AI is a crowdsourced distributed cluster of Image generation workers and text generation workers.</string>
+    <string name="hint_server_horde_usage">You can use default API Key to connect anonymously. However anonymous accounts have the lowest priority when there\'s too many concurrent requests.</string>
+    <string name="hint_server_horde_api_key">API Key</string>
+    <string name="hint_server_horde_use_default_api_key">Use default API key</string>
+    <string name="hint_server_horde_about">About Horde AI</string>
+    <string name="hint_server_horde_get_api_key">Get your API Key</string>
+
+    <string name="hint_hugging_face_title">Hugging Face</string>
+    <string name="hint_hugging_face_sub_title">Hugging Face inference cloud provides a service that allows to test and evaluate publicly accessible machine learning models, or your own private models, for free.</string>
+    <string name="hint_hugging_face_about">About Hugging Face</string>
+    <string name="hint_hugging_face_model">Hugging Face model</string>
+
+    <string name="hint_open_ai_title">OpenAI API</string>
+    <string name="hint_open_ai_sub_title">OpenAI service allows image generation with GPT Image models.</string>
+    <string name="hint_open_ai_about">About OpenAI</string>
+
+    <string name="hint_fal_ai_title">Fal.ai</string>
+    <string name="hint_fal_ai_sub_title">Fal.ai provides hosted image generation model APIs with queue-based inference.</string>
+    <string name="hint_fal_ai_about">Fal.ai API keys</string>
+
+    <string name="hint_arli_ai_title">ArliAI</string>
+    <string name="hint_arli_ai_sub_title">ArliAI provides SDNext-compatible cloud image generation APIs.</string>
+    <string name="hint_arli_ai_about">ArliAI API docs</string>
+    <string name="hint_arli_ai_model">ArliAI model checkpoint</string>
+
+    <string name="hint_stability_ai_title">Stability AI</string>
+    <string name="hint_stability_ai_sub_title">StabilityAI is the image generation service provided by DreamStudio.</string>
+    <string name="hint_stability_ai_about">About Stability AI</string>
+    <string name="hint_stability_ai_engine">Stability AI Engine</string>
+
+    <string name="hint_swarm_ui_title">Provide your Swarm UI URL</string>
+    <string name="hint_swarm_ui_sub_title">A modular web interface for AI image generation, with an emphasis on accessible tools, high performance, and extensibility.</string>
+
+    <string name="hint_local_diffusion_title" translatable="false">Local Diffusion Microsoft ONNX</string>
+    <string name="hint_local_diffusion_sub_title">This configuration uses the Microsoft ONNX runtime to generate images on your phone, with no need to connect to a remote server or cloud.</string>
+    <string name="hint_local_diffusion_warning">Warning! Local Diffusion functionality is in beta-test. Don\'t expect for high quality images using local mode. \n\nThis implementation may not work well on non-powerful phones. Generation performance and speed depends on your phone resources (CPU, RAM) and the size of generated image (the smaller the image size, the faster the generation).</string>
+
+    <string name="hint_mediapipe_title" translatable="false">Local Diffusion Google AI MediaPipe</string>
+    <string name="hint_mediapipe_sub_title">This configuration uses Google AI MediaPipe to generate images on your phone, with no need to connect to a remote server or cloud.</string>
+    <string name="hint_sdxl_title" translatable="false">Local Diffusion SDXL</string>
+    <string name="hint_sdxl_sub_title">This configuration uses stable-diffusion.cpp and allows to run SDXL, SDXL-Turbo, LCM, or quantized GGUF models on your phone.</string>
+    <string name="hint_core_ml_sub_title">Local generation on iPhone.</string>
+    <string name="hint_bonsai_title" translatable="false">Silicon Diffusion PrismML Bonsai</string>
+    <string name="hint_bonsai_android_title" translatable="false">Local Diffusion PrismML Bonsai</string>
+    <string name="hint_bonsai_sub_title">Local Bonsai Image 4B generation on iPhone.</string>
+    <string name="hint_bonsai_android_sub_title">Local Bonsai Image 4B generation on supported devices.</string>
+
+    <string name="drawer_web_ui">Web UI</string>
+
+    <string name="home_tab_txt_to_img">Txt2Img</string>
+    <string name="home_tab_img_to_img">Img2Img</string>
+    <string name="home_tab_gallery">Gallery</string>
+    <string name="home_tab_settings">Settings</string>
+
+    <string name="gallery_tab_image">Image</string>
+    <string name="gallery_tab_original">Original</string>
+    <string name="gallery_tab_info">Info</string>
+    <string name="gallery_action_report">Report</string>
+    <string name="gallery_action_blur">Blur</string>
+    <string name="gallery_action_like">Like</string>
+    <string name="gallery_action_unlike">Unlike</string>
+    <string name="gallery_action_delete">Delete</string>
+
+    <string name="title_text_to_image">Text to Image</string>
+    <string name="title_image_to_image">Image to Image</string>
+    <string name="title_gallery">Gallery</string>
+    <string name="title_history">History</string>
+    <string name="title_gallery_details">Details</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_server_setup">Generation configuration</string>
+    <string name="title_select_sd_model">Select SD ML Model</string>
+    <string name="title_clear_app_cache">Clear app cache</string>
+    <string name="title_debug_menu">Developer mode</string>
+    <string name="title_debug_logger">Logs</string>
+    <string name="title_lora">LoRA</string>
+    <string name="title_hyper_net" translatable="false">Hypernetworks</string>
+    <string name="title_hyper_net_short" translatable="false">H-Net</string>
+    <string name="title_txt_inversion">Textual Inversion</string>
+    <string name="title_txt_inversion_short">Inversion</string>
+    <string name="title_tag_edit">Edit tag</string>
+    <string name="title_select_download_source">Select source</string>
+
+    <string name="gallery_media_store_banner">You have %1$s photos saved in Download/SDAI</string>
+    <string name="gallery_info_field_date">Created</string>
+    <string name="gallery_info_field_type">Type</string>
+    <string name="gallery_info_field_model">Model</string>
+    <string name="gallery_info_field_prompt">Prompt</string>
+    <string name="gallery_info_field_negative_prompt">Negative prompt</string>
+    <string name="gallery_info_field_size">Size</string>
+    <string name="gallery_info_field_sampling_steps">Sampling steps</string>
+    <string name="gallery_info_field_cfg">CFG Scale</string>
+    <string name="gallery_info_field_restore_faces">Restore faces</string>
+    <string name="gallery_info_field_sampler">Sampling method</string>
+    <string name="gallery_info_field_seed">Seed</string>
+    <string name="gallery_info_field_sub_seed">Variation seed</string>
+    <string name="gallery_info_field_sub_seed_strength">Variation strength</string>
+    <string name="gallery_info_field_denoising_strength">Denoising strength</string>
+
+    <string name="gallery_menu_unselect_all">Unselect all</string>
+    <string name="gallery_menu_selected">Selected images: %1$s</string>
+    <string name="gallery_menu_delete_all">Delete all</string>
+    <string name="gallery_menu_export_all">Export all</string>
+    <string name="gallery_menu_selection_mode">Selection mode</string>
+
+    <string name="settings_header_server">AI settings</string>
+    <string name="settings_header_app">App settings</string>
+    <string name="settings_header_info">Info</string>
+    <string name="settings_header_look_and_feel">Look and feel</string>
+    <string name="settings_header_community">Community</string>
+
+    <string name="settings_item_config">Generation configuration</string>
+    <string name="settings_item_sd_model">SD Model</string>
+    <string name="settings_item_stability_ai_credits">Stability AI Credits</string>
+    <string name="settings_item_local_nnapi">Use NNAPI</string>
+    <string name="settings_item_local_nnapi_warning">*NNAPI may still use your phone’s CPU for some or all processing. Hardware acceleration and faster generation are not guaranteed. Turn it off if generation is slower or fails.</string>
+
+    <string name="settings_item_language">Language</string>
+    <string name="settings_item_demo">Demo mode</string>
+    <string name="settings_item_monitor_connection">Monitor connection</string>
+    <string name="settings_item_background_generation">Background generation*</string>
+    <string name="settings_item_background_generation_warning">*Background generation may be delayed or paused by the system. Please check that generation works before enabling this.</string>
+    <string name="settings_item_background_generation_warning_ios">*Background generation may not work reliably with Silicon Diffusion. Make sure Silicon Diffusion works well on your iPhone before enabling this.</string>
+    <string name="settings_item_auto_save">Auto save images</string>
+    <string name="settings_item_auto_save_warning">*Images will always be saved to in-app gallery during background generation.</string>
+    <string name="settings_item_auto_save_media_store">Save to Downloads</string>
+    <string name="settings_item_tagged_input">Tagged input</string>
+    <string name="settings_item_advanced_form_default">Always show advanced options</string>
+    <string name="settings_item_clear_cache">Clear app &amp; gallery cache</string>
+    <string name="settings_item_storage_usage">Storage usage</string>
+    <string name="settings_item_network_usage">Network usage</string>
+
+    <string name="settings_usage_storage_title">Storage usage</string>
+    <string name="settings_usage_storage_subtitle">%1$s used by %2$s.</string>
+    <string name="settings_usage_storage_subtitle_empty">No app storage to clear yet.</string>
+    <string name="settings_usage_network_title">Network usage</string>
+    <string name="settings_usage_network_subtitle">%1$s transferred since the last reset.</string>
+    <string name="settings_usage_category_cache">Cache</string>
+    <string name="settings_usage_category_gallery">Gallery</string>
+    <string name="settings_usage_category_models_onnx">ONNX models</string>
+    <string name="settings_usage_category_models_mediapipe">MediaPipe models</string>
+    <string name="settings_usage_category_models_sdxl">SDXL models</string>
+    <string name="settings_usage_category_models_core_ml">Core ML models</string>
+    <string name="settings_usage_category_models_bonsai">Bonsai models</string>
+    <string name="settings_usage_category_traffic_models">AI model downloads</string>
+    <string name="settings_usage_category_traffic_configs">Config sync</string>
+    <string name="settings_usage_category_traffic_inference">Inference</string>
+    <string name="settings_usage_total">Total</string>
+    <string name="settings_usage_empty">Empty</string>
+    <string name="settings_usage_list_separator">, </string>
+    <string name="settings_usage_list_last_separator"> and </string>
+    <string name="settings_usage_summary_cache">cache</string>
+    <string name="settings_usage_summary_gallery">gallery</string>
+    <string name="settings_usage_summary_models_onnx">ONNX models</string>
+    <string name="settings_usage_summary_models_mediapipe">MediaPipe models</string>
+    <string name="settings_usage_summary_models_sdxl">SDXL models</string>
+    <string name="settings_usage_summary_models_core_ml">Core ML models</string>
+    <string name="settings_usage_summary_models_bonsai">Bonsai models</string>
+    <string name="settings_usage_clear_category">Clear %1$s</string>
+    <string name="settings_usage_clear_all_storage">Clear all %1$s</string>
+    <string name="settings_usage_reset_network">Reset statistics</string>
+    <string name="settings_usage_delete_category_title">Delete storage data?</string>
+    <string name="settings_usage_delete_all_title">Delete all storage data?</string>
+    <string name="settings_usage_delete_cache_text">App cache (%1$s) will be deleted. The app can rebuild it later.</string>
+    <string name="settings_usage_delete_gallery_text">All in-app gallery items (%1$s) will be permanently deleted.</string>
+    <string name="settings_usage_delete_models_text">Downloaded %2$s (%1$s) will be deleted from this device. You can download them again from provider setup.</string>
+    <string name="settings_usage_delete_all_text">Everything shown here (%1$s) will be deleted: %2$s.</string>
+    <string name="settings_usage_storage_note">Gallery items are removed from the in-app gallery. Local models can be downloaded again from provider setup.</string>
+    <string name="settings_usage_network_note">Includes model downloads, configuration sync, inference requests, and Civitai uploads.</string>
+
+    <string name="settings_item_lf_lang">Language</string>
+    <string name="settings_item_lf_gallery_grid">Gallery grid density</string>
+    <string name="settings_item_lf_dynamic_colors">Dynamic colors</string>
+    <string name="settings_item_lf_system_dark_theme">System dark theme</string>
+    <string name="settings_item_lf_dark_theme">Dark theme</string>
+    <string name="settings_item_lf_dark_theme_color">Background color</string>
+    <string name="settings_item_lf_accent_color">Accent color</string>
+
+    <string name="settings_item_report_problem">Report a problem</string>
+    <string name="settings_item_policy">Privacy and legal policy</string>
+    <string name="settings_item_instructions">Server setup instructions</string>
+    <string name="settings_item_donate">Donate</string>
+    <string name="settings_item_on_boarding">View tutorial</string>
+    <string name="settings_item_source">Get source code</string>
+    <string name="settings_item_telegram">Telegram</string>
+    <string name="settings_item_discord">Discord</string>
+    <string name="settings_item_linkedin">LinkedIn</string>
+    <string name="settings_item_project_website">Project website</string>
+    <string name="settings_item_developer_website">Developer website</string>
+    <string name="settings_item_license">License</string>
+
+    <string name="communicating_progress_title">Hang tight, communicating with server…</string>
+    <string name="communicating_progress_sub_title">This could take some time</string>
+    <string name="communicating_random_image_title">Fetching random image…</string>
+    <string name="communicating_local_title">Running Local Diffusion generation</string>
+    <string name="communicating_core_ml_title">Silicon Diffusion generation</string>
+    <string name="communicating_wait_time">Wait time: %1$s</string>
+    <string name="communicating_status_queue">Position in queue: %1$s</string>
+    <string name="communicating_status_steps">Processing step: %1$s/%2$s</string>
+
+    <string name="exporting_progress_title">Exporting your gallery…</string>
+    <string name="exporting_progress_sub_title">It can take some time, depending on photos amount</string>
+
+    <string name="interaction_export_title">Gallery Export</string>
+    <string name="interaction_export_sub_title">This will export all the gallery images as *.zip archive. This process may be long if you have many images, would you like to proceed?</string>
+    <string name="interaction_export_sub_title_selection">This will export selected gallery images as *.zip archive. Would you like to proceed?</string>
+    <string name="interaction_cache_sub_title">This will reset app settings and delete all the generated images. Do you want to proceed?</string>
+
+    <string name="interaction_warning_title">Warning</string>
+    <string name="interaction_warning_localhost_sub_title">You are trying to connect to localhost (127.0.0.1) server.\n\nIt may not work unless the server is running on this device or a network route is configured.</string>
+
+    <string name="interaction_delete_generation_title">Delete image</string>
+    <string name="interaction_delete_generation_sub_title">Are you sure you want to permanently delete this image?</string>
+
+    <string name="interaction_delete_all_title">Delete all images</string>
+    <string name="interaction_delete_all_sub_title">Are you sure you want to permanently delete all images?</string>
+
+    <string name="interaction_delete_selection_title">Delete images</string>
+    <string name="interaction_delete_selection_sub_title">Are you sure you want to permanently delete selected images?</string>
+
+    <string name="interaction_delete_local_model_title">Delete model</string>
+    <string name="interaction_delete_local_model_sub_title">Are you sure you want to delete model "%1$s"?</string>
+
+    <string name="interaction_in_paint_clear_title">Clear drawings</string>
+    <string name="interaction_in_paint_clear_sub_title">Are you sure you want to clear drawings?</string>
+
+    <string name="interaction_background_scheduled_title">Background generation scheduled</string>
+    <string name="interaction_background_scheduled_sub_title">The task for background AI generation has been created.\n\nIn some cases, the system may start background work with a delay.\n\nYou will receive notifications about the start, progress and completion of generation.</string>
+
+    <string name="interaction_background_running_title">Background generation running</string>
+    <string name="interaction_background_running_sub_title">Currently you already have a generation running in background, please wait until it\'s finished.</string>
+
+    <string name="gallery_empty_title">There is nothing here yet…</string>
+    <string name="gallery_empty_sub_title">Try to generate something, and you will see your image here!</string>
+
+    <string name="status_connected">⚡️ Connected</string>
+    <string name="status_disconnected">️❌ Disconnected</string>
+    <string name="status_communicating">️Communicating…</string>
+
+    <string name="error_title">Error</string>
+    <string name="error_empty">Field can\'t be empty</string>
+    <string name="error_empty_url">Server URL should not be empty</string>
+    <string name="error_empty_field">Field should not be empty</string>
+    <string name="error_invalid">Invalid input</string>
+    <string name="error_invalid_scheme">Server URL should start with <b>http://</b> or <b>https://</b></string>
+    <string name="error_invalid_port">Port should be in range from 0 to 65535</string>
+    <string name="error_invalid_url">Invalid Server URL</string>
+    <string name="error_localhost_url">You can not use localhost (127.0.0.1) URL to connect to server.</string>
+    <string name="error_min_size">Minimum size is %1$s</string>
+    <string name="error_max_size">Maximum size is %1$s</string>
+    <string name="error_size_multiple">Size must be divisible by %1$s</string>
+    <string name="error_download_fail">Download failed</string>
+    <string name="error_generic">Something wrong happened while processing your request, please try again later.</string>
+
+    <string name="notification_pending_title">Generation pending…</string>
+
+    <string name="notification_started_title">Background generation started!</string>
+
+    <string name="notification_running_title">Generation running…</string>
+    <string name="notification_running_sub_title">Please wait until generation is complete.</string>
+
+    <string name="notification_cancel_title">Generation canceled</string>
+    <string name="generation_background_gpu_unavailable">Background GPU generation is unavailable on this device. Turn off Background generation to run this model while SDAI is open.</string>
+
+    <string name="notification_finish_title">Generation complete 🤩</string>
+    <string name="notification_finish_sub_title">Click here to open the application.</string>
+
+    <string name="notification_fail_title">Generation failed 😞</string>
+    <string name="notification_fail_sub_title">Click here to open the application.</string>
+
+    <string name="model_local_diffusion" translatable="false">Local Diffusion</string>
+
+    <string name="model_local_custom_switch">Load custom model</string>
+    <string name="model_local_permission_header">Permissions</string>
+    <string name="model_local_permission_title">To load a custom model, allow SDAI to access the selected files.</string>
+    <string name="model_local_permission_button">Setup permission</string>
+    <string name="model_local_path_header">Model path</string>
+    <string name="model_local_path_title">Local model folder path</string>
+    <string name="model_local_path_button">Select folder</string>
+
+    <string name="model_local_custom_title">To use local custom model, place it to local folder in your phone storage.</string>
+    <string name="model_local_custom_sub_title">The final folder structure should be:</string>
+
+    <string name="debug_section_main">Debugging</string>
+    <string name="debug_section_ld" translatable="false">Local Diffusion</string>
+    <string name="debug_section_work_manager">Work Manager API</string>
+    <string name="debug_section_qa">QA actions</string>
+    <string name="debug_action_unlock">Developer mode unlocked!</string>
+    <string name="debug_action_logger">View logs</string>
+    <string name="debug_action_logger_clear">Clear all logs</string>
+    <string name="debug_action_work_restart_txt2img">Restart last txt2img task</string>
+    <string name="debug_action_work_restart_img2img">Restart last img2img task</string>
+    <string name="debug_action_work_cancel_all">Cancel all workers</string>
+    <string name="debug_action_ld_allow_cancel">Allow to interrupt generation</string>
+    <string name="debug_action_ld_scheduler">Process scheduler</string>
+    <string name="debug_action_bad_base64">Insert bad Base64 in DB</string>
+    <string name="debug_logger_empty">No logs found.</string>
+
+    <string name="extras_empty_title">Nothing here…</string>
+    <string name="extras_empty_sub_title_lora">Add some content on %1$s server to: \n\n%2$s</string>
+    <string name="extras_empty_sub_title_hypernet">Add some content on %1$s server to: \n\n%2$s</string>
+    <string name="extras_empty_sub_title_embedding">Add some content on %1$s server to: \n\n.%2$s</string>
+
+    <string name="in_paint_title" translatable="false">Inpaint</string>
+    <string name="in_paint_tab_1">Draw</string>
+    <string name="in_paint_tab_2">Adjust</string>
+
+    <string name="in_paint_mode_masked">Inpaint masked</string>
+    <string name="in_paint_mode_not_masked">Inpaint not masked</string>
+
+    <string name="in_paint_mask_content_fill">Fill</string>
+    <string name="in_paint_mask_content_original">Original</string>
+    <string name="in_paint_mask_content_latent_noise">Latent noise</string>
+    <string name="in_paint_mask_content_latent_nothing">Latent nothing</string>
+
+    <string name="in_paint_area_whole">Whole picture</string>
+    <string name="in_paint_area_only_masked">Only masked</string>
+
+    <string name="donate_title_thanks">Thanks to this amazing people for the support ❤</string>
+    <string name="donate_bs_title">SDAI is an open source application that:</string>
+    <string name="donate_bs_sub_title">• Lets you create images with AI;\n• Gives you freedom to choose your generation provider;\n• Has no ADs, telemetry and does not spy on you;\n• Is an open source software;\n• You are welcome to use it for free.</string>
+
+    <string name="permission_storage">Storage</string>
+    <string name="permission_notifications">Notifications</string>
+
+    <string name="premission_rationale_title">Missing permissions.</string>
+    <string name="premission_rationale_sub_title">Please allow %1$s permission in application settings.</string>
+
+    <string name="scheduler_main">Main Thread</string>
+    <string name="scheduler_io">I/O Thread</string>
+    <string name="scheduler_computation">Computation</string>
+    <string name="scheduler_single_thread">Single Thread</string>
+
+    <string name="on_boarding_page_universal_title">[SDAI]\nAI Image Generator.</string>
+    <string name="on_boarding_page_universal_subtitle">Create images with remote providers and a streamlined mobile workflow.</string>
+    <string name="on_boarding_page_universal_create">Create images</string>
+    <string name="on_boarding_page_universal_connect">Connect providers</string>
+    <string name="on_boarding_page_universal_android">Android</string>
+    <string name="on_boarding_page_universal_ios">iOS</string>
+    <string name="on_boarding_page_form_title">Advanced [AI image]\ngeneration features.</string>
+    <string name="on_boarding_page_local_title">[Offline] Local Diffusion\nAI generation.</string>
+    <string name="on_boarding_page_core_ml_title">[Offline] Silicon Diffusion\nAI generation.</string>
+    <string name="on_boarding_page_ui_title">Configure, customize,\nmake it [yours]!</string>
+    <string name="on_boarding_page_provider_title">[Freedom] to choose your\nAI generation provider.</string>
+
+    <string name="report_title">Report Image</string>
+    <string name="report_submit">Submit Report</string>
+    <string name="report_description">Report description</string>
+    <string name="report_sent">Your report was sent!</string>
+    <string name="report_done">Go back</string>
+
+    <string name="report_reason_inappropriate_content">Inappropriate content</string>
+    <string name="report_reason_violence">Violence</string>
+    <string name="report_reason_hateful_speech">Hateful speech</string>
+    <string name="report_reason_intellectual">Intellectual property infringement</string>
+    <string name="report_reason_adult">Adult content</string>
+    <string name="report_reason_other">Other</string>
+
+    <string name="settings_item_benchmark">Benchmark</string>
+    <string name="title_benchmark">Benchmark</string>
+    <string name="benchmark_run">Run benchmark</string>
+    <string name="benchmark_running">Running benchmark…</string>
+    <string name="benchmark_running_title">Running benchmark</string>
+    <string name="benchmark_running_sub_title">Measuring a safe inference-like CPU and memory workload.</string>
+    <string name="benchmark_no_results">No results yet</string>
+    <string name="benchmark_score">Device score</string>
+    <string name="benchmark_estimated_time_value">Estimated generation time: %1$s s</string>
+    <string name="benchmark_estimated_time_short">Estimated time</string>
+    <string name="benchmark_seconds">%1$s s</string>
+    <string name="benchmark_last_run">Last run</string>
+    <string name="benchmark_device">Device</string>
+    <string name="benchmark_hardware">Hardware</string>
+    <string name="benchmark_capabilities">Acceleration</string>
+    <string name="benchmark_no_capabilities">No dedicated hardware acceleration APIs were detected.</string>
+    <string name="benchmark_available">Available</string>
+    <string name="benchmark_unavailable">Unavailable</string>
+    <string name="benchmark_backend_supported">Supported</string>
+    <string name="benchmark_backend_unavailable">Backend unavailable</string>
+    <string name="benchmark_backend_not_validated">Not validated</string>
+    <string name="benchmark_backend_not_recommended">Not recommended</string>
+    <string name="benchmark_recommendations">Recommended settings</string>
+    <string name="benchmark_recommendations_empty">Run a benchmark to calculate safe local generation settings.</string>
+    <string name="benchmark_provider_recommended_settings">%1$s recommended settings</string>
+    <string name="benchmark_provider_not_recommended">Not recommended</string>
+    <string name="benchmark_recommended">Recommended</string>
+    <string name="benchmark_not_recommended">Not recommended</string>
+    <string name="benchmark_status">Status</string>
+    <string name="benchmark_cpu">CPU</string>
+    <string name="benchmark_gpu">GPU</string>
+    <string name="benchmark_ram">RAM</string>
+    <string name="benchmark_vram">VRAM</string>
+    <string name="benchmark_os">OS</string>
+    <string name="benchmark_processors">Cores</string>
+    <string name="benchmark_recommended_size">Size</string>
+    <string name="benchmark_recommended_steps">Steps</string>
+    <string name="benchmark_recommended_cfg">CFG scale</string>
+    <string name="benchmark_recommended_providers">Providers</string>
+    <string name="benchmark_recommended_background">Background generation</string>
+    <string name="benchmark_recommended_backend">SDXL backend</string>
+    <string name="benchmark_share_results">Share benchmark results</string>
+    <string name="benchmark_unknown">Unknown</string>
+    <string name="benchmark_mb">%1$s MB</string>
+    <string name="benchmark_error_generic">Unable to run benchmark.</string>
+    <string name="benchmark_first_local_generation_title">Run benchmark?</string>
+    <string name="benchmark_first_local_generation_text">You are trying to run on-device generation for the first time. Would you like to run a benchmark to determine recommended parameters?</string>
+    <string name="benchmark_exceeded_title">Continue with these settings?</string>
+    <string name="benchmark_exceeded_text">The selected settings exceed benchmark recommendations. The device may run out of memory or local generation may fail.</string>
+    <string name="benchmark_exceeded_do_not_ask">Do not ask again</string>
+    <string name="benchmark_limit_image_size">Image size is higher than recommended.</string>
+    <string name="benchmark_limit_sampling_steps">Sampling steps are higher than recommended.</string>
+    <string name="benchmark_limit_batch_count">Batch size is higher than recommended.</string>
+    <string name="benchmark_limit_hires_fix">High-resolution fix is not recommended for this device.</string>
+    <string name="benchmark_limit_provider">The selected local provider is not recommended for this device.</string>
+    <string name="benchmark_limit_backend">The selected SDXL backend differs from the benchmark recommendation.</string>
+    <string name="benchmark_issue_platform_unsupported">This provider is not supported on the current platform.</string>
+    <string name="benchmark_issue_low_memory">There is not enough memory for stable local generation.</string>
+    <string name="benchmark_issue_low_score">Benchmark score is below the safe threshold for this provider.</string>
+    <string name="benchmark_issue_onnx_slow_low_memory">ONNX is only recommended at a small size on this low-memory class of device.</string>
+    <string name="benchmark_issue_mediapipe_unstable_low_memory">MediaPipe is not recommended on this low-memory/Adreno device class because it may crash immediately.</string>
+    <string name="benchmark_issue_sdxl_tiny_experimental_only">SDXL may only work here as a tiny experimental CPU run, so it is not recommended.</string>
+    <string name="benchmark_issue_sdxl_backend_not_validated">Vulkan API was found, but the SDXL Vulkan backend was not validated by a safe benchmark.</string>
+    <string name="benchmark_issue_accelerator_api_not_available">The required acceleration API was not found.</string>
+    <string name="settings_generation_timeout">Generation timeout</string>
+    <string name="settings_generation_timeout_description">Maximum wait for each network AI generation request. Applies to new requests.</string>
+    <string name="settings_generation_timeout_minutes">%1$s min</string>
+    <string name="settings_generation_timeout_unlimited">No limit</string>
+    <string name="settings_connection_timeout">Connection timeout</string>
+    <string name="settings_connection_timeout_description">Time allowed for provider setup and metadata requests. Applies to new requests.</string>
+    <string name="settings_connection_timeout_ios_description">Limits provider setup and metadata requests. iOS manages low-level connection timing automatically.</string>
+    <string name="srv_type_open_ai_compatible">OpenAI-compatible</string>
+    <string name="open_ai_compatible_help">Connect to an image server or proxy using the OpenAI image API. Enter the complete API prefix, for example https://host/prefix/v1. The API key is optional. The server determines which models and sizes are supported.</string>
+    <string name="open_ai_compatible_url">API base URL (including /v1)</string>
+    <string name="open_ai_compatible_optional_key">API key (optional)</string>
+    <string name="open_ai_compatible_unverified_title">Connection unverified</string>
+    <string name="open_ai_compatible_unverified_text">The server does not support model discovery. Configuration is saved, but image generation has not been verified. Enter the image model ID on the generation screen.</string>
+    <string name="open_ai_compatible_model">Image model ID</string>
+    <string name="open_ai_compatible_model_required">Enter an image model ID.</string>
+    <string name="open_ai_compatible_positive_size">Enter a positive pixel dimension.</string>
+    <string name="open_ai_compatible_img2img_unsupported">This provider supports text-to-image only.</string>
+    <string name="open_ai_compatible_http_auth">Authentication failed. Check the API key and server permissions.</string>
+    <string name="open_ai_compatible_http_rate">The server rate or account limit was reached. Try again later.</string>
+    <string name="open_ai_compatible_http_request">The server rejected the request. Check the model, dimensions and prompt.</string>
+    <string name="open_ai_compatible_http_server">The image server failed. Try again later.</string>
+    <string name="open_ai_compatible_http_error">The server request failed (HTTP %1$d).</string>
+    <string name="open_ai_compatible_image_failure">The image could not be received or decoded. Check the server and try again.</string>
+    <string name="srv_type_open_ai_oauth">ChatGPT OAuth</string>
+    <string name="open_ai_oauth_help">Sign in with ChatGPT to generate images directly. Device login must be enabled in your account or workspace. This unofficial integration may change.</string>
+    <string name="open_ai_oauth_login">Sign in with ChatGPT</string>
+    <string name="open_ai_oauth_logout">Sign out</string>
+    <string name="open_ai_oauth_signed_in">Signed in. Connect to use this account.</string>
+    <string name="open_ai_oauth_open_browser">Open the sign-in page</string>
+    <string name="open_ai_oauth_code_help">Enter this code only for the login you started in SDAI. The code expires in 15 minutes.</string>
+    <string name="open_ai_oauth_waiting">Waiting for authorization…</string>
+    <string name="open_ai_oauth_login_required">Sign in with ChatGPT in provider configuration first.</string>
+    <string name="open_ai_oauth_unavailable">Device login is unavailable. Enable device-code login in ChatGPT security settings or contact your workspace administrator.</string>
+    <string name="open_ai_oauth_expired">The sign-in code expired. Start sign-in again.</string>
+    <string name="open_ai_oauth_identity_changed">The account or provider changed. Submit the generation again.</string>
+    <string name="open_ai_oauth_storage_error">Protected account storage is unavailable. Unlock the device and try again.</string>
+    <string name="open_ai_oauth_error">The ChatGPT request failed. Check your connection, account access and selected dimensions, then try again.</string>
+    <string name="open_ai_oauth_reset">Reset local session</string>
+    <string name="error_samplers_unavailable">Could not load sampling methods. Check the server connection and retry.</string>
+    <string name="error_seed_format">Enter a non-negative whole number, -1, or leave empty.</string>
+    <string name="error_seed_max">Seed must not exceed %1$s.</string>
+    <string name="auth_storage_unavailable">Saved credentials are temporarily unavailable. Retry when the device is unlocked.</string>
+    <string name="auth_storage_unreadable">Saved credentials cannot be read. Retry, or reset saved credentials and enter them again.</string>
+    <string name="auth_storage_write_failed">Credentials could not be saved. Retry before connecting.</string>
+    <string name="auth_storage_reset">Reset saved credentials</string>
+    <string name="auth_storage_reset_confirm">Remove saved Basic Auth credentials? You will need to enter them again. Models, images, other settings and ChatGPT sign-in are kept.</string>
+
+    <string name="ui_diagnostics_title">UI diagnostics</string>
+    <string name="ui_diagnostics_capture">Record UI diagnostics</string>
+    <string name="ui_diagnostics_reset">Reset capture</string>
+    <string name="ui_diagnostics_share">Share capture</string>
+
+    <string name="native_generation_engine_unknown">Local engine</string>
+    <string name="native_generation_busy">Another local generation is still stopping. Wait and try again.</string>
+    <string name="native_generation_connection">The local engine could not start. Try again.</string>
+    <string name="native_generation_process_died">The local engine stopped unexpectedly. Try again, or review the model and backend settings.</string>
+    <string name="native_generation_unresponsive">The local engine stopped responding. Try again, or review the model and backend settings.</string>
+    <string name="native_generation_engine_failed">The local engine could not complete generation. Review the model and backend settings before trying again.</string>
+    <string name="native_generation_invalid_result">The local engine returned an invalid image. Try again.</string>
+    <string name="native_generation_interrupted">Generation was interrupted before completion. Try again when ready.</string>
+    <string name="native_generation_failure_context">%1$s: %2$s</string>
+    <string name="native_generation_stage_preparing">Preparing model…</string>
+    <string name="native_generation_stage_tokenizing">Encoding prompt…</string>
+    <string name="native_generation_stage_denoising">Generating image…</string>
+    <string name="native_generation_stage_decoding">Decoding image…</string>
+    <string name="native_generation_stage_running">Running image engine…</string>
+    <string name="native_generation_stage_writing_result">Saving result…</string>
+
+    <string name="srv_type_easy_diffusion">Easy Diffusion</string>
+    <string name="easy_diffusion_subtitle">Generate on your own Easy Diffusion server.</string>
+    <string name="easy_diffusion_setup_hint">Enable network sharing in Easy Diffusion settings, save and restart. Enter the computer’s LAN address, for example http://192.168.1.10:9000. This connection uses no password.</string>
+    <string name="easy_diffusion_sampler">Sampler: DDIM (fixed)</string>
+    <string name="easy_diffusion_models_failed">Could not load checkpoints. Check the connection and refresh.</string>
+    <string name="easy_diffusion_models_empty">Install an SD1.5 checkpoint on the server, refresh and select it.</string>
+    <string name="easy_diffusion_refresh_models">Refresh checkpoints</string>
+    <string name="easy_diffusion_failure">Easy Diffusion could not complete the request. Check the server, connection and selected checkpoint, then retry.</string>
+    <string name="easy_diffusion_timeout">Easy Diffusion timed out. Check the server and timeout setting, then retry. If submission was not acknowledged, remote completion is unknown.</string>
+    <string name="easy_diffusion_submission_unknown">The Easy Diffusion submission was not acknowledged. Remote completion is unknown. Check the server before retrying.</string>
+
+    <!-- MNN SD 1.5 -->
+    <string name="srv_type_mnn">MNN SD 1.5</string>
+    <string name="hint_mnn_profile">One 512×512 image, PNDM, CFG 7.5, 1–50 steps. CPU or OpenCL.</string>
+    <string name="hint_mnn_profile_ios">One 512×512 image, PNDM, CFG 7.5, 1–50 steps. CPU or Metal.</string>
+    <string name="hint_mnn_backend">MNN backend</string>
+    <string name="settings_usage_summary_models_mnn">MNN models</string>
+    <string name="local_catalog_error_title">Unable to load models</string>
+    <string name="local_catalog_error_body">Check your connection and try again. Your local models remain available.</string>
+    <string name="local_catalog_empty_title">No models available</string>
+    <string name="local_catalog_empty_body">Try refreshing the catalog again later.</string>
+    <string name="download_all">Download all</string>
+    <string name="download_cancel_all">Cancel all downloads</string>
+    <string name="download_switch_title">Switch downloads?</string>
+    <string name="download_switch_message">Another provider is downloading models. Switching stops those downloads and starts this provider. Completed models are kept.</string>
+    <string name="download_switch_confirm">Switch</string>
+    <string name="loading">Loading</string>
+    <string name="notification_download_finish_title">Download complete 🤩</string>
+    <string name="notification_download_fail_title">Download failed 😞</string>
+    <string name="notification_download_cancel_title">Download canceled</string>
+    <string name="backup_title">Backup and restore</string>
+    <string name="backup_category_providers">Provider configuration</string>
+    <string name="backup_category_gallery">Gallery and history</string>
+    <string name="backup_category_network">Network statistics</string>
+    <string name="backup_category_settings">App settings</string>
+    <string name="backup_items">%1$s items</string>
+    <string name="backup_unavailable">Empty or unsupported by this version</string>
+    <string name="backup_provider_choices">Provider choices</string>
+    <string name="backup_create_description">Choose the data to take with you. Model files are not included.</string>
+    <string name="backup_secrets_warning">Provider backups include API keys and passwords. This file is not encrypted. Store it somewhere safe.</string>
+    <string name="backup_restore_description">Choose a backup, then select what to restore. Gallery and network data are added; selected app settings are replaced.</string>
+    <string name="backup_choose_file">Choose backup file</string>
+    <string name="backup_archive_details">SDAI %1$s · %2$s</string>
+    <string name="backup_created_at">Created: %1$s</string>
+    <string name="backup_skipped">Skipped or unsupported: %1$s</string>
+    <string name="backup_welcome_title">Bring your SDAI data with you</string>
+    <string name="backup_welcome_description">Have a backup? Restore your providers, gallery and preferences before choosing a provider. You can also start fresh.</string>
+    <string name="backup_restore_from_file">Restore from backup</string>
+    <string name="backup_continue">Continue</string>
+    <string name="backup_working">Working on your backup…</string>
+    <string name="backup_done">Done</string>
+    <string name="backup_restore">Restore selected data</string>
+    <string name="backup_create">Create backup</string>
+    <string name="backup_create_tab">Create</string>
+    <string name="backup_restore_tab">Restore</string>
+    <string name="backup_error">Could not finish. Check the file and available storage, then try again.</string>
+    <string name="backup_canceled">Canceled. Any completed restore sections are kept.</string>
+    <string name="backup_exported">Backup saved</string>
+    <string name="backup_partial">Restore stopped. Completed sections are kept; retry resumes the remaining sections.</string>
+    <string name="backup_restored">Selected data restored</string>
+    <string name="backup_conflict_title">Replace provider settings?</string>
+    <string name="backup_conflict_description">Restoring will replace saved settings for: %1$s. Your current provider will stay selected.</string>
+    <string name="backup_replace_providers">Replace provider settings</string>
+    <string name="backup_cancel">Cancel</string>
+    <string name="backup_shared_credentials_retained">Shared sign-in credentials were kept to preserve unselected providers: %1$s.</string>
+    <string name="settings_item_dim_screen">Dim screen</string>
+    <string name="settings_item_dim_screen_warning">*Screen dimming is active only when background generation is off.</string>
+
+    <string name="settings_item_performance_overlay">Performance overlay</string>
+    <string name="performance_cpu">CPU</string>
+    <string name="performance_ram">RAM</string>
+    <string name="performance_memory_value">%1$s / %2$s MiB</string>
+    <string name="performance_this_app">This app</string>
+    <string name="performance_total">Total</string>
+    <string name="gallery_info_field_provider">Provider</string>
+    <string name="gallery_info_field_acceleration">Acceleration</string>
+    <string name="gallery_info_field_duration">Generation time</string>
+    <string name="gallery_info_acceleration_none">None</string>
+    <string name="gallery_info_field_device">Device</string>
+    <string name="gallery_info_field_os">OS</string>
+    <string name="action_choose_generation">Choose generation</string>
+    <string name="title_generation_options">Generation options</string>
+    <string name="title_generation_history">Generation history</string>
+    <string name="action_show_help">Show help for %1$s</string>
+    <string name="settings_help_beta">This feature is still being refined and may behave unexpectedly. Results can vary between devices and providers.</string>
+    <string name="settings_help_server_header">Choose how SDAI connects to your generation provider and manages generation requests.</string>
+    <string name="settings_help_configuration">Choose a generation provider and configure its connection or local models.</string>
+    <string name="settings_help_backup">Save selected settings and gallery data to a backup file, or restore them from one. Model files are not included.</string>
+    <string name="settings_help_benchmark">Check your device performance and get a suggested setup for local generation.</string>
+    <string name="settings_help_credits">Shows the remaining credits reported by your connected Stability AI account.</string>
+    <string name="settings_help_connection_timeout">Choose how long to wait when connecting to a provider or loading its setup data. Increase this for slow connections.</string>
+    <string name="settings_help_generation_timeout">Limit how long a generation request can run. No limit lets it wait until it finishes or you cancel.</string>
+    <string name="settings_help_model">Choose the model used by the current provider for new images.</string>
+    <string name="settings_help_nnapi">Try Android neural acceleration for ONNX models. Turn this off to use the CPU; acceleration may be unsupported or slower on some devices.</string>
+    <string name="settings_help_background_generation">Allow generation to continue after leaving the app. When off, generation stays in the foreground. The system may delay or pause background work.</string>
+    <string name="settings_help_debug_menu">Open diagnostic tools for troubleshooting. These advanced controls can change how the app behaves.</string>
+    <string name="settings_help_app_header">Control how SDAI saves images, displays generation progress and uses device resources.</string>
+    <string name="settings_help_performance_overlay">Show CPU and memory charts in the generation dialog. Turn this off to hide the charts.</string>
+    <string name="settings_help_dim_screen">Dim the screen during foreground generation. Touch the screen to brighten it; turn this off to keep normal brightness.</string>
+    <string name="settings_help_monitor_connection">Check the connection to your configured server automatically. Turn this off to stop these automatic checks.</string>
+    <string name="settings_help_auto_save">Automatically keep generated images in the in-app gallery. When off, save results manually. Background generation always saves its results.</string>
+    <string name="settings_help_media_store">Also save a copy to your device’s shared storage when an image is added to the in-app gallery. When off, new saves stay inside SDAI.</string>
+    <string name="settings_help_tagged_input">Edit prompts as separate tags. Turn this off to use a regular text field.</string>
+    <string name="settings_help_advanced_default">Show advanced controls whenever Generation options is expanded. Turn this off to show a separate button for opening and hiding advanced options.</string>
+    <string name="settings_help_storage_usage">See space used by gallery images, caches and downloaded catalog models. Custom model files are not counted.</string>
+    <string name="settings_help_network_usage">See network data recorded by SDAI, grouped by provider. This does not include traffic from other apps.</string>
+    <string name="settings_help_look_header">Personalize the app language, gallery layout and colors.</string>
+    <string name="settings_help_language">Choose the language used for app labels and messages.</string>
+    <string name="settings_help_gallery_grid">Choose the thumbnail density. Denser layouts fit more, smaller images on screen. The number of columns adapts to the available width.</string>
+    <string name="settings_help_dynamic_colors">Use colors from your device wallpaper when available. Turn this off to use the app color choices.</string>
+    <string name="settings_help_system_dark">Match the app to your device light or dark appearance. Turn this off to choose the appearance here.</string>
+    <string name="settings_help_manual_dark">Use a dark appearance in the app. Turn this off for a light appearance.</string>
+    <string name="settings_help_dark_palette">Choose the background shade used in dark mode. This changes the interface, not generated images.</string>
+    <string name="settings_help_accent_color">Choose the highlight color for app buttons and controls.</string>
+    <string name="settings_help_community_header">Find SDAI news, community discussions and project websites.</string>
+    <string name="settings_help_telegram">Open the SDAI Telegram community to follow updates and join discussions.</string>
+    <string name="settings_help_discord">Open the SDAI Discord community to discuss the app and share ideas.</string>
+    <string name="settings_help_linked_in">Open the SDAI LinkedIn page for project news and updates.</string>
+    <string name="settings_help_project_website">Open the project website for app information, downloads and documentation.</string>
+    <string name="settings_help_developer_website">Open the developer website to learn about the person behind SDAI and other work.</string>
+    <string name="settings_help_info_header">Find help, project information and ways to support SDAI.</string>
+    <string name="settings_help_donate">See ways to support SDAI development. Donations are optional.</string>
+    <string name="settings_help_onboarding">Review the introductory walkthrough and learn how to get started with the app.</string>
+    <string name="settings_help_faq">Find answers to common questions about setting up and using SDAI.</string>
+    <string name="settings_help_blog">Read release notes, announcements, and articles about SDAI.</string>
+    <string name="settings_help_report_problem">Report a problem with the app. Include what happened and the steps needed to reproduce it.</string>
+    <string name="settings_help_privacy">Read how SDAI handles data and the terms that apply to using the app.</string>
+    <string name="settings_help_license">Read the open-source license that covers SDAI.</string>
+    <string name="settings_help_source_code">Open the public source code to explore how SDAI works or contribute to the project.</string>
+    <string name="home_help_txt_to_img">Create an image from a written description using your current generation provider.</string>
+    <string name="home_help_img_to_img">Choose an input image and describe how you want to change it. Available controls depend on your generation provider.</string>
+    <string name="home_help_gallery">Browse generations saved in the app. Open an image to view its details, share it or reuse its generation settings.</string>
+    <string name="home_help_settings">Manage your generation provider, app behavior, appearance and language. Storage, backup and support options are also here.</string>
+    <string name="debug_help_section_logs">Inspect app logs or clear the stored log files when troubleshooting a problem.</string>
+    <string name="debug_help_logs_view">Open the app log viewer to inspect recorded messages and errors.</string>
+    <string name="debug_help_logs_clear">Delete the stored app log files. This cannot be undone and does not delete your images or settings.</string>
+    <string name="debug_help_section_diagnostics">Record a limited set of screen events and UI performance counters to help investigate responsiveness problems.</string>
+    <string name="debug_help_capture">On starts a new UI capture and clears the previous capture. Off stops recording and keeps the captured data available to share.</string>
+    <string name="debug_help_capture_reset">Clear the recorded UI events and counters. Recording stays on or off as it is now.</string>
+    <string name="debug_help_capture_share">Open the system share sheet with the current UI diagnostic report. You choose where to send it; opening the sheet does not send it automatically.</string>
+    <string name="debug_help_section_work">Troubleshoot background generation by restarting the last saved task or cancelling scheduled work.</string>
+    <string name="debug_help_retry_txt">Submit the last saved text-to-image background task again. This can start a new generation and use provider credits or device resources.</string>
+    <string name="debug_help_retry_img">Submit the last saved image-to-image background task again. This can start a new generation and use provider credits or device resources.</string>
+    <string name="debug_help_cancel_work">Request cancellation of all app background-generation tasks, including queued and running work.</string>
+    <string name="debug_help_section_local">Legacy debugging preferences for local generation. Current engines may manage cancellation and execution threads themselves.</string>
+    <string name="debug_help_allow_cancel">On enables optional cancellation where the engine uses this preference. Off does not hide cancellation built into current local engines.</string>
+    <string name="debug_help_scheduler">Save a thread preference for older local generation code. Current local engines manage their own execution threads and do not use this setting.</string>
+    <string name="debug_help_section_qa">Test actions deliberately create unusual app data to check error handling. Use them only when investigating a problem.</string>
+    <string name="debug_help_bad_image">Add a test entry with invalid image data to your gallery. It will appear as an image-loading error; your existing images are not changed.</string>
+    <string name="home_help_web_ui">Open the web interface of your configured server inside the app. Its controls and availability are provided by that server.</string>
+    <string name="help_generation_history">Choose a saved generation to reuse its prompts and generation settings in this form. Applying it replaces the current form values.</string>
+    <string name="help_provider_configuration">Tap this card to open configuration, change provider or update its setup.</string>
+    <string name="help_input_photo">Choose an image from your device as the starting image. Your prompt and generation options stay as they are.</string>
+    <string name="help_input_camera">Open the camera and take a new starting image. Your prompt and generation options stay as they are.</string>
+    <string name="help_input_saved_image">Choose an image saved in the app gallery as the starting image. Only its image is applied; your prompt and generation options stay as they are.</string>
+    <string name="help_input_random_image">Download a random image from the internet to use as the starting image. Your prompt and generation options stay as they are.</string>
+    <string name="help_swap_dimensions">Exchange the output width and height, for example 768×512 becomes 512×768. This changes the output shape while keeping the input image intact.</string>
+    <string name="help_aspect_ratio">Choose an output shape such as square, portrait or landscape. The form adjusts width and height to match the chosen ratio.</string>
+    <string name="help_lora">A LoRA is a small trained model add-on that helps draw a particular style, character or subject. Choose compatible LoRAs installed on your server and adjust their influence in the prompt.</string>
+    <string name="help_inversion">Textual inversion creates an embedding: a learned shortcut word for a style or concept. Add an embedding from your server to the positive or negative prompt to guide what the model draws or avoids.</string>
+    <string name="help_hypernetwork">A hypernetwork is a small trained network that changes how a compatible model responds to your prompt, often to influence style. Choose one installed on your server and adjust its strength.</string>
+    <string name="help_imagine">Create images from the current prompt, input image when used, and generation options. The selected provider runs the AI model. Remote providers receive these inputs and may use credits. Demo mode returns sample images instead. Tapping starts the task.</string>
+    <string name="help_gallery_selection">Choose several gallery images to export, delete, like or blur together. Tapping an image selects it instead of opening its details until you leave selection mode.</string>
+    <string name="help_gallery_browse">Open the device folder used for exported images, when the platform supports browsing that folder.</string>
+    <string name="help_gallery_export_all">After confirmation, package all in-app gallery images and their generation details into a ZIP archive for export. A large gallery can take a while.</string>
+    <string name="help_gallery_delete_all">Ask for confirmation before permanently removing every image and its generation record from the in-app gallery. Export a backup first if you want to keep them.</string>
+    <string name="help_detail_export">Open the system share sheet for the image currently shown. On the source-image tab, this shares the original input image. You choose where to save or send it.</string>
+    <string name="help_detail_report">Open a report form for this image. Review the report before sending it.</string>
+    <string name="help_detail_like">Mark this image as a favorite in your gallery. Tap again to remove the favorite mark.</string>
+    <string name="help_detail_txt2img">Open Text to Image with this generation’s recorded prompts and settings filled in. This replaces the current form values; you decide when to generate.</string>
+    <string name="help_detail_img2img">Open Image to Image with this image and its recorded generation settings. From the source-image tab, reuse the original input instead. This replaces the current form values.</string>
+    <string name="help_detail_blur">Toggle a privacy blur over this image in the app. The original image stays intact.</string>
+    <string name="help_detail_prompt">Share the prompt and recorded generation details as text through the system share sheet. You choose the receiving app or person.</string>
+    <string name="help_detail_delete">Ask for confirmation before permanently removing this image and its generation record from the in-app gallery.</string>
+    <string name="help_detail_image_tab">View the generated output image. Swipe between saved images and zoom in to inspect details.</string>
+    <string name="help_detail_original_tab">View the original input image used for this image-to-image generation.</string>
+    <string name="help_detail_info_tab">View the saved prompt, dimensions, model and other recorded generation details. Missing values depend on what was available when the image was created.</string>
+    <string name="help_setup_instructions">Open the server setup guide in your browser. It explains how to enable the server API so SDAI can connect.</string>
+    <string name="help_setup_demo">On previews the app using sample images. It ignores your prompt and does not run AI generation. Off uses your own server address for real generation.</string>
+    <string name="help_setup_default_key">On uses AI Horde’s shared anonymous key. Off lets you enter your own account key. Requests using the anonymous key may have lower priority.</string>
+    <string name="help_setup_about">Open this provider’s website in your browser to learn about its image service and account requirements.</string>
+    <string name="help_setup_get_key">Open AI Horde’s registration page in your browser to create an account and obtain your own API key.</string>
+    <string name="help_setup_custom_model">On lets you choose your own compatible model files. Off shows catalog models. Your original custom model files stay in their chosen folder.</string>
+    <string name="demo_explanation_title">Before you try Demo mode</string>
+    <string name="demo_explanation_body">Demo mode lets you explore SDAI using sample images. It does not create new images from your prompt, so the pictures will not match what you type.\n\nFor real generation with AUTOMATIC1111, you need a running AUTOMATIC1111 WebUI server: a program on your computer or another host that runs the image model. Turn Demo mode off and enter that server’s address. You can also choose a different provider in Set provider.</string>
+    <string name="demo_explanation_understand">I understand that Demo mode uses no AI and its sample images won’t match my prompt.</string>
+    <string name="demo_explanation_feedback">I agree not to post misleading reviews or issue reports claiming the app is broken because demo images don’t match my prompt.</string>
+    <string name="demo_explanation_continue">Agree and continue</string>
+    <string name="demo_explanation_close">Close and turn off Demo mode</string>
+    <string name="app_update_title">Update available</string>
+    <string name="app_update_message">Version %1$s is available. Would you like to open the download page?</string>
+    <string name="app_update_action">Update</string>
+    <string name="app_update_later">Later</string>
+
+    <string name="civitai_title">Civitai</string>
+    <string name="civitai_account">Account</string>
+    <string name="civitai_key_help">You can also connect with a Civitai API key that allows reading your profile and publishing media.</string>
+    <string name="civitai_api_key">API key</string>
+    <string name="civitai_connect">Connect with API key</string>
+    <string name="civitai_get_key">Manage API keys on Civitai</string>
+    <string name="civitai_disconnect">Disconnect account</string>
+    <string name="civitai_enable">Enable</string>
+    <string name="civitai_auto_upload">Auto-upload generated images</string>
+    <string name="civitai_public_notice">Newly generated output images, prompts, generation settings and recorded device details will be published publicly on Civitai with SDAI attribution. Existing gallery images and input images are not automatically uploaded.</string>
+    <string name="civitai_history">Upload history</string>
+    <string name="civitai_history_empty">No images uploaded from SDAI yet.</string>
+    <string name="civitai_failure">Could not complete the Civitai operation. Check your connection and account permissions. If a post may have been created, check Civitai before trying again.</string>
+    <string name="civitai_sign_in">Sign in with Civitai</string>
+    <string name="civitai_action_help">Publish this generated output to Civitai with its settings and SDAI attribution. Tap again after upload to open its post.</string>
+    <string name="civitai_login_required">You are not signed in to Civitai. Would you like to open Civitai settings and connect your account now?</string>
+    <string name="civitai_success">Image uploaded to Civitai. It may remain hidden while Civitai processes it. Tap the Civitai action again to open the post.</string>
+    <string name="settings_header_integrations">Integrations</string>
+    <string name="settings_help_integrations_header">Connect external services and open your configured server’s web interface.</string>
+    <string name="settings_help_web_ui">Open the web interface of your configured server inside the app. Its controls and availability are provided by that server.</string>
+    <string name="settings_help_civitai">Manage your Civitai account, automatic uploads and upload history.</string>
+    <string name="civitai_upload_uploading">Uploading…</string>
+    <string name="civitai_upload_published">Published</string>
+    <string name="civitai_upload_failed">Upload failed — open Civitai</string>
+    <string name="civitai_upload_uncertain">Upload could not be confirmed — check Civitai</string>
+    <string name="backup_category_civitai">Civitai</string>
+
+    <string name="faq_title">FAQ</string>
+    <string name="faq_search">Search FAQ</string>
+    <string name="faq_no_results">No questions match your search and filters.</string>
+    <string name="faq_load_error">Could not load the FAQ. Check your connection and try again.</string>
+    <string name="faq_cached">Showing saved answers. The latest FAQ is unavailable.</string>
+    <string name="faq_show_answer">Show answer</string>
+    <string name="faq_hide_answer">Hide answer</string>
+    <string name="blog_title">Blog</string>
+    <string name="blog_cached">Showing the saved blog.</string>
+    <string name="blog_load_error">Couldn’t load the blog.</string>
+    <string name="blog_post_missing">This article is unavailable.</string>
+    <string name="blog_share_post">Share article</string>
+    <string name="blog_share_error">Couldn’t open the share sheet.</string>
+    <string name="generation_configuration">Generation configuration</string>
+    <string name="upscaler_configuration">Upscaler configuration</string>
+    <string name="upscaler_title">Upscaler</string>
+    <string name="upscaler_action">Upscale</string>
+    <string name="upscaler_local_provider">ESRGAN</string>
+    <string name="upscaler_provider_help">AI upscaling increases image resolution and enhances edges and fine detail. Use it with existing images or as a final step after generation.</string>
+    <string name="upscaler_mnn_provider">MNN</string>
+    <string name="upscaler_tag_tiled_inference">Tiled inference</string>
+    <string name="upscaler_esrgan_description">ESRGAN uses AI to enlarge images and enhance edges and fine detail on your device. Use it with existing images or after generation.</string>
+    <string name="upscaler_mnn_description">MNN uses AI to enlarge images and enhance edges and fine detail on your device. Use it with existing images or after generation.</string>
+    <string name="upscaler_unavailable">No upscaler is available on this platform.</string>
+    <string name="upscaler_model">Upscaler model</string>
+    <string name="upscaler_pipeline_toggle">Upscale generated images</string>
+
+    <string name="upscaler_setup_required">Choose a downloaded upscaler model in configuration.</string>
+    <string name="upscaler_retry">Retry</string>
+    <string name="upscaler_limits">Images larger than 1024 pixels on either edge require confirmation before proportional downscaling.</string>
+    <string name="upscaler_running">Upscaling…</string>
+
+    <string name="settings_help_upscaler_configuration">Choose an upscaling provider and configure its local models.</string>
+    <string name="upscaler_options">Upscaler parameters</string>
+    <string name="upscaler_provider">Upscaler provider</string>
+    <string name="error_upscaler_generation_size">With upscaling enabled, generation size must not exceed 1024 × 1024 pixels. Reduce the size or disable upscaling.</string>
+    <string name="upscaler_models">Upscaler models</string>
+    <string name="generation_provider">Generation provider</string>
+    <string name="upscaler_downscale_title">Input image will be downscaled</string>
+    <string name="upscaler_downscale_message">The upscaler supports input images up to 1024 × 1024 pixels. Your image will be downscaled so its longest edge is 1024 pixels, preserving its aspect ratio and the whole image.</string>
+    <string name="upscaler_continue">Continue</string>
+    <string name="upscaler_scale_factor">Scale factor</string>
+    <string name="donate_options_title">Ways to support</string>
+    <string name="donate_network_label">Network: %1$s</string>
+    <string name="donate_copy_address">Copy address</string>
+    <string name="donate_address_copied">Address copied</string>
+    <string name="donate_options_error">Unable to load donation options.</string>
+    <string name="donate_options_empty">No donation options are available right now.</string>
+    <string name="donate_supporters_tab">Supporters</string>
+    <string name="donate_supporters_empty">No supporter acknowledgements are available yet.</string>
+    <string name="donate_cached">Showing saved donation options. The latest options are unavailable.</string>
+    <string name="settings_item_music_break">Music break</string>
+    <string name="settings_help_music_break">Watch the SDAI music video by D10G3N on YouTube.</string>
+    <string name="donate_support_explanation">Donations help keep SDAI in development. All features remain available without a donation.</string>
+    <string name="donate_tip_unavailable">Support purchases are currently unavailable.</string>
+    <string name="donate_tip_error">The store could not complete this request. Please try again.</string>
+    <string name="donate_tip_pending">Your support request was submitted to Apple.</string>
+    <string name="donate_tip_thanks">Thank you for supporting SDAI!</string>
+</resources>

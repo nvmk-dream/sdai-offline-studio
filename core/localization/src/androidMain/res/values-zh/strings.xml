@@ -1,0 +1,1022 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 系统通用标签 -->
+    <string name="tag_steps" translatable="false">步数: %1$s</string>
+    <string name="tag_denoising" translatable="false">降噪: %1$s</string>
+
+    <!-- 系统通用按钮和标签 -->
+    <string name="empty">空</string>
+    <string name="language">中文简体</string>
+    <string name="locale">zh</string>
+    <string name="ok">确定</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="cancel">取消</string>
+    <string name="retry">重试</string>
+    <string name="delete">删除</string>
+    <string name="download">下载</string>
+    <string name="width">宽度</string>
+    <string name="height">高度</string>
+    <string name="browse">浏览</string>
+    <string name="apply">应用</string>
+    <string name="close">关闭</string>
+    <string name="next">下一步</string>
+    <string name="success">✅ 成功</string>
+    <string name="failure">❌ 失败</string>
+
+    <string name="gallery_grid_spacious">宽松</string>
+    <string name="gallery_grid_balanced">均衡</string>
+    <string name="gallery_grid_compact">紧凑</string>
+    <string name="gallery_grid_dense">密集</string>
+
+    <!-- 设置和配置 -->
+    <string name="version">版本 %1$s</string>
+    <string name="settings_footer_developed_by">由 Moroz Inc. 开发</string>
+
+    <!-- 启动画面状态 -->
+    <string name="splash_status_initializing">初始化中…</string>
+    <string name="splash_status_fetching">获取数据中…</string>
+    <string name="splash_status_launching">正在启动应用！</string>
+
+    <!-- 本地生成模式提示 -->
+    <string name="local_no_img2img_support_title">不可用</string>
+    <string name="local_no_img2img_support_sub_title">图像到图像模式不适用于使用本地设备资源生成图像。</string>
+    <string name="local_no_img2img_support_sub_title_2">要使用图像到图像模式，您可以在配置中选择基于服务器生成的方法。</string>
+
+    <!-- OpenAI服务提示 -->
+    <string name="openai_no_img2img_support_sub_title">此应用中的 OpenAI 图像生成不支持图像到图像模式。</string>
+    <string name="openai_no_img2img_support_sub_title_2">要使用图像到图像模式，请在配置中选择基于服务器的提供方。</string>
+
+    <!-- 操作按钮 -->
+    <string name="action_generate">想象</string>
+    <string name="action_export">导出</string>
+    <string name="action_delete_image">删除图像</string>
+    <string name="action_select">选择</string>
+    <string name="action_connect">连接</string>
+    <string name="action_setup">设置</string>
+    <string name="action_share_image">分享图像</string>
+    <string name="action_share_prompt">分享</string>
+    <string name="action_send_to_txt2img">在 txt2img 中使用</string>
+    <string name="action_send_to_img2img">在 img2img 中使用</string>
+    <string name="action_close">关闭</string>
+    <string name="action_save">保存</string>
+    <string name="action_update">更新</string>
+    <string name="action_skip">跳过</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_clear">清除</string>
+    <string name="action_draw">绘制</string>
+    <string name="action_options_show">显示高级选项</string>
+    <string name="action_options_hide">隐藏高级选项</string>
+    <string name="action_image_picker_gallery">选择照片</string>
+    <string name="action_image_picker_camera">拍摄新照片</string>
+    <string name="action_image_picker_random">随机图像</string>
+    <string name="action_change_configuration">更改配置</string>
+    <string name="action_back">返回</string>
+    <string name="action_menu">菜单</string>
+    <string name="action_copy">复制</string>
+    <string name="message_text_copied">已复制</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_install_instructions">安装</string>
+    <string name="action_swap_dimensions">交换宽度和高度</string>
+    <string name="action_aspect_ratio">宽高比</string>
+    <string name="action_scroll_to_top">滚动到顶部</string>
+    <string name="action_scroll_to_bottom">滚动到底部</string>
+    <string name="action_send">发送</string>
+    <string name="action_done">完成</string>
+    <string name="action_reset">重置</string>
+    <string name="action_show_password">显示密码</string>
+    <string name="action_hide_password">隐藏密码</string>
+    <string name="message_image_saved">图像已保存</string>
+    <string name="message_share_sheet_opened">分享面板已打开</string>
+    <string name="message_image_saving">正在保存</string>
+    <string name="message_image_sharing">正在分享</string>
+    <string name="message_image_data_received">已收到图像数据</string>
+    <string name="message_image_unavailable">图像不可用</string>
+    <string name="title_generation_results">结果</string>
+    <string name="title_provider">提供商</string>
+    <string name="title_lora_item">LoRA %1$s</string>
+    <string name="label_alias">别名：%1$s</string>
+    <string name="generation_result_meta">%1$sx%2$s | %3$s 步</string>
+    <string name="history_result_meta">%1$sx%2$s | %3$s 步 | CFG %4$s</string>
+    <string name="error_image_picking_unavailable">此平台不支持选择图像。</string>
+    <string name="error_image_saving_unavailable">此平台不支持保存生成的图像。</string>
+    <string name="error_image_sharing_unavailable">此平台不支持分享生成的图像。</string>
+    <string name="error_unable_to_save_image">无法保存图像。</string>
+    <string name="error_unable_to_share_image">无法分享图像。</string>
+    <string name="error_img2img_openai_unsupported">此应用不支持 OpenAI 的 image-to-image。</string>
+    <string name="error_img2img_local_android_only">Local Diffusion image-to-image 在此设备上不可用。</string>
+    <string name="error_img2img_select_input">请先选择输入图像。</string>
+    <string name="error_generation_out_of_memory">服务器的 GPU 内存不足。请减小图像尺寸、Hires 缩放/步数，或关闭 Hires.Fix。</string>
+    <string name="error_source_android_only">此提供商在此设备上不可用。</string>
+    <string name="error_source_img2img_unsupported">此提供商在这里不支持 image-to-image。</string>
+    <string name="setup_localhost_url_title">Localhost URL</string>
+    <string name="setup_localhost_url_text">此地址指向当前设备。仅当此平台可以访问服务器时才继续。</string>
+    <!-- 服务配置步骤 -->
+    <string name="srv_step_1">设置提供商</string>
+    <string name="srv_step_2">配置</string>
+
+    <!-- 服务类型 -->
+    <string name="srv_type_local" translatable="false">Local Diffusion Microsoft ONNX (测试版)</string>
+    <string name="srv_type_hugging_face" translatable="false">Hugging Face 推理</string>
+    <string name="srv_type_media_pipe">Local Diffusion Google AI MediaPipe (测试版)</string>
+
+    <!-- 提示信息 -->
+    <string name="hint_prompt">提示文本</string>
+    <string name="hint_prompt_negative">负面提示文本</string>
+    <string name="placeholder_prompt">输入提示词</string>
+    <string name="placeholder_negative_prompt">描述你想避免的内容</string>
+    <string name="placeholder_pixels">像素</string>
+    <string name="placeholder_seed">随机种子</string>
+    <string name="placeholder_number">输入数值</string>
+    <string name="placeholder_folder_path">输入文件夹路径</string>
+    <string name="placeholder_tag">输入标签</string>
+    <string name="placeholder_report_details">描述问题</string>
+    <string name="placeholder_login">输入用户名</string>
+    <string name="placeholder_password">输入密码</string>
+    <string name="placeholder_api_key">输入 API 密钥</string>
+    <string name="hint_zoom">缩放: %1$sx</string>
+    <string name="hint_sampling_steps">采样步数: %1$s</string>
+    <string name="hint_batch">批量: %1$s</string>
+    <string name="hint_batch_tag">批量</string>
+    <string name="hint_multiple_models">多个模型</string>
+    <string name="hint_offline_generation">离线生成</string>
+    <string name="hint_own_server">个人服务器</string>
+    <string name="provider_search_hint">搜索提供商</string>
+    <string name="provider_filter_type_all">全部</string>
+    <string name="provider_filter_type_self_hosted">自托管</string>
+    <string name="provider_filter_type_cloud">云端</string>
+    <string name="provider_filter_type_local">本地</string>
+    <string name="provider_filter_readiness">就绪状态</string>
+    <string name="provider_filter_tags">标签</string>
+    <string name="provider_no_results">没有符合这些筛选条件的提供商。</string>
+    <string name="provider_options_title">提供商选项</string>
+    <string name="provider_action_filters">筛选</string>
+    <string name="provider_action_sort">排序</string>
+    <string name="provider_sort_title">排序</string>
+    <string name="provider_sort_default">默认</string>
+    <string name="provider_sort_recent">最近更新</string>
+    <string name="provider_sort_oldest">最久未更新</string>
+    <string name="provider_readiness_experimental">实验性</string>
+    <string name="provider_readiness_alpha">Alpha</string>
+    <string name="provider_readiness_beta">Beta</string>
+    <string name="provider_readiness_stable">稳定</string>
+    <string name="provider_version">%1$s</string>
+    <string name="provider_tag_text_to_image">文本转图像</string>
+    <string name="provider_tag_image_to_image">图像转图像</string>
+    <string name="provider_tag_own_server">自托管服务器</string>
+    <string name="provider_tag_lora">LoRA</string>
+    <string name="provider_tag_textual_inversion">文本反转</string>
+    <string name="provider_tag_hypernetworks">Hypernetworks</string>
+    <string name="provider_tag_batch">批量生成</string>
+    <string name="provider_tag_multiple_models">多个模型</string>
+    <string name="provider_tag_offline">离线</string>
+    <string name="hint_cfg_scale">CFG 缩放: %1$s</string>
+    <string name="hint_sampler">采样方法</string>
+    <string name="hint_scheduler">调度器</string>
+    <string name="hint_forge_modules">Forge 模块</string>
+    <string name="hint_style_preset">风格预设</string>
+    <string name="hint_clip_guidance_preset">Clip 引导预设</string>
+    <string name="hint_restore_faces">恢复面孔</string>
+    <string name="hint_hires_enabled">Hires 修复</string>
+    <string name="hint_hires_upscaler">Hires 放大器</string>
+    <string name="hint_hires_scale">Hires 缩放: %1$s</string>
+    <string name="hint_hires_steps">Hires 步数: %1$s</string>
+    <string name="hint_hires_denoising">Hires 降噪: %1$s</string>
+    <string name="hint_adetailer_enabled">ADetailer</string>
+    <string name="hint_adetailer_model">ADetailer 模型</string>
+    <string name="hint_adetailer_confidence">ADetailer 置信度: %1$s</string>
+    <string name="hint_adetailer_denoising">ADetailer 降噪: %1$s</string>
+    <string name="hint_adetailer_not_installed">未安装 ADetailer</string>
+    <string name="hint_seed">种子</string>
+    <string name="hint_sub_seed">变体种子</string>
+    <string name="hint_nsfw">允许 NSFW 内容</string>
+    <string name="hint_sub_seed_strength">变体强度: %1$s</string>
+    <string name="hint_denoising_strength">降噪强度: %1$s</string>
+    <string name="hint_server_url">服务器 URL</string>
+    <string name="hint_sd_model">SD 模型</string>
+    <string name="hint_login">登录</string>
+    <string name="hint_password">密码</string>
+    <string name="hint_model_open_ai">OpenAI 模型</string>
+    <string name="hint_image_size">图像大小</string>
+    <string name="hint_fal_ai_endpoint">Fal.ai 端点</string>
+    <string name="hint_fal_ai_acceleration">加速</string>
+    <string name="hint_sdxl_backend">运行时后端</string>
+    <string name="hint_bonsai_backend">运行时后端</string>
+    <string name="hint_fal_ai_sync_mode">同步模式</string>
+    <string name="title_input_image">输入图像</string>
+    <string name="hint_quality">质量</string>
+    <string name="hint_style">风格</string>
+    <string name="hint_tag">标签</string>
+    <string name="hint_value">值</string>
+    <string name="hint_mask_blur">掩码模糊: %1$s</string>
+    <string name="hint_only_masked_padding">仅掩码填充: %1$s 像素</string>
+    <string name="hint_mask_mode">掩码模式</string>
+    <string name="hint_mask_content">掩码内容</string>
+    <string name="hint_in_paint_area">修复区域</string>
+    <string name="hint_autodetect">自动检测</string>
+
+    <!-- 认证方式 -->
+    <string name="auth_title">授权</string>
+    <string name="auth_anonymous">匿名</string>
+    <string name="auth_http_basic">HTTP 基本认证</string>
+
+    <!-- 服务器设置提示 -->
+    <string name="hint_server_setup_title">请提供您的 AUTOMATIC1111 WebUI URL</string>
+    <string name="hint_server_setup_sub_title">AUTOMATIC1111 是使用 Gradio 构建的 AI 图像生成 Web 界面。</string>
+    <string name="hint_valid_urls">以下是服务器 URL 的示例：\n• http://192.168.0.2:%1$s\n• http://yourdomain.com:%1$s\n• https://yourdomain.com</string>
+    <string name="hint_demo_mode">此模式允许您测试应用程序的行为，即使您没有 AUTOMATIC1111 WebUI 服务器\n\n在演示模式下，应用程序将忽略用户 prompt，不使用 AI 服务器，并返回一些模拟图像。</string>
+    <string name="hint_args_warning" tools:ignore="TypographyDashes">在连接之前确保：\n• 您正在运行 AUTOMATIC1111 WebUI 并带有标志 --api --listen\n• 您的防火墙没有阻止 7860 端口\n• 手机与您的 PC 在同一 WiFi 下</string>
+    <string name="hint_args_swarm_ui_warning" tools:ignore="TypographyDashes">在连接之前确保：\n• 您的防火墙没有阻止 7801 端口\n• 手机与您的 PC 在同一 WiFi 下</string>
+
+    <!-- Horde AI云连接提示 -->
+    <string name="hint_server_horde_title">Horde AI Cloud</string>
+    <string name="hint_server_horde_sub_title">Horde AI 是由图像生成和文本生成服务器组成的分布式集群。</string>
+    <string name="hint_server_horde_usage">您可以使用默认 API 密钥以匿名方式连接。然而，匿名账户在并发请求过多时优先级最低。</string>
+    <string name="hint_server_horde_api_key">API 密钥</string>
+    <string name="hint_server_horde_use_default_api_key">使用默认 API 密钥</string>
+    <string name="hint_server_horde_about">关于 Horde AI</string>
+    <string name="hint_server_horde_get_api_key">获取您的 API 密钥</string>
+
+    <!-- Hugging Face连接提示 -->
+    <string name="hint_hugging_face_title">Hugging Face</string>
+    <string name="hint_hugging_face_sub_title">Hugging Face 推理云提供免费测试、评估公开可访问的机器学习模型的服务，您也可以使用私有的自定义模型。</string>
+    <string name="hint_hugging_face_about">关于 Hugging Face</string>
+    <string name="hint_hugging_face_model">Hugging Face 模型</string>
+
+    <!-- OpenAI连接提示 -->
+    <string name="hint_open_ai_title">OpenAI API</string>
+    <string name="hint_open_ai_sub_title">OpenAI 服务支持使用 GPT Image 模型生成图像。</string>
+    <string name="hint_open_ai_about">关于 OpenAI</string>
+
+    <!-- Fal.ai连接提示 -->
+    <string name="hint_fal_ai_title">Fal.ai</string>
+    <string name="hint_fal_ai_sub_title">Fal.ai 提供托管的图像生成模型 API，并使用基于队列的推理。</string>
+    <string name="hint_fal_ai_about">Fal.ai API 密钥</string>
+
+    <string name="hint_arli_ai_title">ArliAI</string>
+    <string name="hint_arli_ai_sub_title">ArliAI 提供兼容 SDNext 的云端图像生成 API。</string>
+    <string name="hint_arli_ai_about">ArliAI API 文档</string>
+    <string name="hint_arli_ai_model">ArliAI 模型 checkpoint</string>
+
+    <!-- Stability AI连接提示 -->
+    <string name="hint_stability_ai_title">Stability AI</string>
+    <string name="hint_stability_ai_sub_title">StabilityAI 是由 DreamStudio 提供的图像生成服务。</string>
+    <string name="hint_stability_ai_about">关于 Stability AI</string>
+    <string name="hint_stability_ai_engine">Stability AI 引擎</string>
+
+    <!-- Swarm UI-->
+    <string name="hint_swarm_ui_title">提供你的 Swarm UI URL</string>
+    <string name="hint_swarm_ui_sub_title">模块化的 AI 图像生成 Web 用户界面，专注于易访问、高性能和可扩展性。</string>
+
+    <!-- 本地扩散提示 -->
+    <string name="hint_local_diffusion_sub_title">此配置使用 Microsoft ONNX 运行时，您可以直接在手机上生成图像，而无需连接至远程服务器或云。</string>
+    <string name="hint_local_diffusion_warning">警告！Local Diffusion 功能处于测试版。可能无法获得高质量图像。\n\n此功能在资源受限设备上可能不及预期。生成性能和速度取决于您的手机资源（CPU、RAM）和生成的图像大小（图像越小，生成越快）。</string>
+
+    <string name="hint_mediapipe_sub_title">此配置使用 Google AI MediaPipe 运行时，您可以直接在手机上生成图像，而无需连接至远程服务器或云。</string>
+    <string name="hint_sdxl_sub_title">此配置使用 stable-diffusion.cpp，可在手机上运行 SDXL、SDXL-Turbo、LCM 或量化 GGUF 模型。</string>
+    <string name="hint_core_ml_sub_title">在 iPhone 上进行本地生成。</string>
+    <string name="hint_bonsai_sub_title">在 iPhone 上进行本地 Bonsai Image 4B 生成。</string>
+    <string name="hint_bonsai_android_sub_title">在受支持设备上进行本地 Bonsai Image 4B 生成。</string>
+
+    <!-- 抽屉 -->
+    <string name="drawer_web_ui">网络界面</string>
+
+    <!-- 主界面标签 -->
+    <string name="home_tab_txt_to_img">文本转图像</string>
+    <string name="home_tab_img_to_img">图像转图像</string>
+    <string name="home_tab_gallery">图库</string>
+    <string name="home_tab_settings">设置</string>
+
+    <!-- 画廊标签 -->
+    <string name="gallery_tab_image">图像</string>
+    <string name="gallery_tab_original">原始</string>
+    <string name="gallery_tab_info">信息</string>
+    <string name="gallery_action_report">举报</string>
+    <string name="gallery_action_blur">模糊</string>
+    <string name="gallery_action_like">点赞</string>
+    <string name="gallery_action_unlike">取消点赞</string>
+    <string name="gallery_action_delete">删除</string>
+
+    <!-- 界面标题 -->
+    <string name="title_text_to_image">文本转图像</string>
+    <string name="title_image_to_image">图像转图像</string>
+    <string name="title_gallery">图库</string>
+    <string name="title_history">历史</string>
+    <string name="title_gallery_details">详情</string>
+    <string name="title_settings">设置</string>
+    <string name="title_server_setup">生成配置</string>
+    <string name="title_select_sd_model">选择 SD ML 模型</string>
+    <string name="title_clear_app_cache">清除应用缓存</string>
+    <string name="title_debug_menu">开发者模式</string>
+    <string name="title_debug_logger">日志</string>
+    <string name="title_lora">LoRA</string>
+    <string name="title_txt_inversion">文本反转</string>
+    <string name="title_txt_inversion_short">反转</string>
+    <string name="title_tag_edit">编辑标签</string>
+    <string name="title_select_download_source">选择来源</string>
+
+    <!-- 画廊媒体存储横幅 -->
+    <string name="gallery_media_store_banner">您在 Download/SDAI 中保存了%1$s张照片。</string>
+    <string name="gallery_info_field_date">创建日期</string>
+    <string name="gallery_info_field_type">类型</string>
+    <string name="gallery_info_field_model">模型</string>
+    <string name="gallery_info_field_prompt">提示文本</string>
+    <string name="gallery_info_field_negative_prompt">负面提示文本</string>
+    <string name="gallery_info_field_size">大小</string>
+    <string name="gallery_info_field_sampling_steps">采样步骤</string>
+    <string name="gallery_info_field_cfg">CFG 缩放</string>
+    <string name="gallery_info_field_restore_faces">恢复面孔</string>
+    <string name="gallery_info_field_sampler">采样方法</string>
+    <string name="gallery_info_field_seed">种子</string>
+    <string name="gallery_info_field_sub_seed">变体种子</string>
+    <string name="gallery_info_field_sub_seed_strength">变体强度</string>
+    <string name="gallery_info_field_denoising_strength">降噪强度</string>
+
+    <string name="gallery_menu_unselect_all">取消全部选择</string>
+    <string name="gallery_menu_selected">已选图片：%1$s</string>
+    <string name="gallery_menu_delete_all">全部删除</string>
+    <string name="gallery_menu_export_all">全部导出</string>
+    <string name="gallery_menu_selection_mode">选择模式</string>
+
+    <!-- 设置标题 -->
+    <string name="settings_header_server">AI 设置</string>
+    <string name="settings_header_app">应用设置</string>
+    <string name="settings_header_info">信息</string>
+    <string name="settings_header_look_and_feel">外观和感觉</string>
+    <string name="settings_header_community">社区</string>
+
+    <!-- 设置项 -->
+    <string name="settings_item_config">生成配置</string>
+    <string name="settings_item_sd_model">SD 模型</string>
+    <string name="settings_item_stability_ai_credits">Stability AI 积分</string>
+    <string name="settings_item_local_nnapi">使用 NNAPI</string>
+    <string name="settings_item_local_nnapi_warning">*NNAPI 仍可能使用手机的 CPU 完成部分或全部计算，无法保证使用硬件加速或更快地生成图像。如果生成速度变慢或失败，请关闭 NNAPI。</string>
+
+    <!-- 语言设置 -->
+    <string name="settings_item_language">语言</string>
+    <string name="settings_item_demo">演示模式</string>
+    <string name="settings_item_monitor_connection">监控连接</string>
+    <string name="settings_item_background_generation">背景生成*</string>
+    <string name="settings_item_background_generation_warning">*后台生成可能会被系统延迟或暂停。启用前，请确认生成可以正常工作。</string>
+    <string name="settings_item_background_generation_warning_ios">*背景生成可能无法与 Silicon Diffusion 稳定配合使用。启用前，请确保 Silicon Diffusion 可在您的 iPhone 上正常运行。</string>
+    <string name="settings_item_auto_save">自动保存图像</string>
+    <string name="settings_item_auto_save_warning">*在后台生成期间，图像将始终保存到应用程序内图库。</string>
+    <string name="settings_item_auto_save_media_store">保存到 Downloads</string>
+    <string name="settings_item_tagged_input">标记输入</string>
+    <string name="settings_item_advanced_form_default">始终显示高级选项</string>
+    <string name="settings_item_clear_cache">清除应用和图库缓存</string>
+    <string name="settings_item_storage_usage">存储使用情况</string>
+    <string name="settings_item_network_usage">流量使用情况</string>
+
+    <string name="settings_usage_storage_title">存储使用情况</string>
+    <string name="settings_usage_storage_subtitle">%2$s 已使用 %1$s。</string>
+    <string name="settings_usage_storage_subtitle_empty">暂无可清理的应用存储。</string>
+    <string name="settings_usage_network_title">流量使用情况</string>
+    <string name="settings_usage_network_subtitle">自上次重置以来已传输 %1$s。</string>
+    <string name="settings_usage_category_cache">缓存</string>
+    <string name="settings_usage_category_gallery">图库</string>
+    <string name="settings_usage_category_models_onnx">ONNX 模型</string>
+    <string name="settings_usage_category_models_mediapipe">MediaPipe 模型</string>
+    <string name="settings_usage_category_models_sdxl">SDXL 模型</string>
+    <string name="settings_usage_category_models_core_ml">Core ML 模型</string>
+    <string name="settings_usage_category_models_bonsai">Bonsai 模型</string>
+    <string name="settings_usage_category_traffic_models">AI 模型下载</string>
+    <string name="settings_usage_category_traffic_configs">配置同步</string>
+    <string name="settings_usage_category_traffic_inference">推理</string>
+    <string name="settings_usage_total">总计</string>
+    <string name="settings_usage_empty">空</string>
+    <string name="settings_usage_list_separator">、</string>
+    <string name="settings_usage_list_last_separator">和</string>
+    <string name="settings_usage_summary_cache">缓存</string>
+    <string name="settings_usage_summary_gallery">图库</string>
+    <string name="settings_usage_summary_models_onnx">ONNX 模型</string>
+    <string name="settings_usage_summary_models_mediapipe">MediaPipe 模型</string>
+    <string name="settings_usage_summary_models_sdxl">SDXL 模型</string>
+    <string name="settings_usage_summary_models_core_ml">Core ML 模型</string>
+    <string name="settings_usage_summary_models_bonsai">Bonsai 模型</string>
+    <string name="settings_usage_clear_category">清除 %1$s</string>
+    <string name="settings_usage_clear_all_storage">全部清除 %1$s</string>
+    <string name="settings_usage_reset_network">重置统计</string>
+    <string name="settings_usage_delete_category_title">删除存储数据？</string>
+    <string name="settings_usage_delete_all_title">删除全部存储数据？</string>
+    <string name="settings_usage_delete_cache_text">应用缓存（%1$s）将被删除。应用稍后可以重新生成。</string>
+    <string name="settings_usage_delete_gallery_text">应用内图库中的所有项目（%1$s）将被永久删除。</string>
+    <string name="settings_usage_delete_models_text">已下载的 %2$s（%1$s）将从此设备删除。之后可在提供方设置中重新下载。</string>
+    <string name="settings_usage_delete_all_text">这里显示的所有内容（%1$s）都将被删除：%2$s。</string>
+    <string name="settings_usage_storage_note">图库项目会从应用内图库中删除。本地模型可在提供商设置中重新下载。</string>
+    <string name="settings_usage_network_note">包括模型下载、配置同步、推理请求和 Civitai 上传。</string>
+
+    <!-- 外观和感觉设置 -->
+    <string name="settings_item_lf_lang">语言</string>
+    <string name="settings_item_lf_gallery_grid">图库网格密度</string>
+    <string name="settings_item_lf_dynamic_colors">动态颜色</string>
+    <string name="settings_item_lf_system_dark_theme">系统暗色主题</string>
+    <string name="settings_item_lf_dark_theme">暗色主题</string>
+    <string name="settings_item_lf_dark_theme_color">背景颜色</string>
+    <string name="settings_item_lf_accent_color">强调色</string>
+
+    <!-- 帮助和反馈 -->
+    <string name="settings_item_report_problem">报告问题</string>
+    <string name="settings_item_policy">隐私和法律政策</string>
+    <string name="settings_item_instructions">服务器设置说明</string>
+    <string name="settings_item_donate">捐赠</string>
+    <string name="settings_item_on_boarding">查看教程</string>
+    <string name="settings_item_source">获取源代码</string>
+    <string name="settings_item_telegram">Telegram</string>
+    <string name="settings_item_discord">Discord</string>
+    <string name="settings_item_linkedin">LinkedIn</string>
+    <string name="settings_item_project_website">项目网站</string>
+    <string name="settings_item_developer_website">开发者网站</string>
+    <string name="settings_item_license">许可证</string>
+
+    <!-- 通信状态 -->
+    <string name="communicating_progress_title">请稍等，正在与服务器通信…</string>
+    <string name="communicating_progress_sub_title">这可能需要一些时间</string>
+    <string name="communicating_random_image_title">正在获取随机图像…</string>
+    <string name="communicating_local_title">正在运行 Local Diffusion</string>
+    <string name="communicating_core_ml_title">正在运行 Silicon Diffusion</string>
+    <string name="communicating_wait_time">等待时间：%1$s</string>
+    <string name="communicating_status_queue">队列位置：%1$s</string>
+    <string name="communicating_status_steps">处理步数：%1$s/%2$s</string>
+
+    <!-- 导出进度 -->
+    <string name="exporting_progress_title">导出您的图库…</string>
+    <string name="exporting_progress_sub_title">这可能需要一些时间，取决于照片数量</string>
+
+    <!-- 交互提示 -->
+    <string name="interaction_export_title">图库导出</string>
+    <string name="interaction_export_sub_title">这将把所有图库图像导出为 *.zip 压缩包。此过程在图片较多时可能更耗时，您确定继续吗？</string>
+    <string name="interaction_export_sub_title_selection">这将选定的图库图像导出为 *.zip 存档。您要继续吗？</string>
+    <string name="interaction_cache_sub_title">这将重置应用设置并删除所有生成的图像。您想继续吗？</string>
+
+    <!-- 警告互动 -->
+    <string name="interaction_warning_title">警告</string>
+    <string name="interaction_warning_localhost_sub_title">您正在尝试连接到本地主机（127.0.0.1）服务器。\n\n如果服务器未在此设备上运行，或未配置网络路由，它可能无法工作。</string>
+
+    <!-- 删除图像提示 -->
+    <string name="interaction_delete_generation_title">删除图像</string>
+    <string name="interaction_delete_generation_sub_title">您确定要永久删除此图像吗？</string>
+
+    <string name="interaction_delete_all_title">删除所有图像</string>
+    <string name="interaction_delete_all_sub_title">您确定要永久删除所有图像吗？</string>
+
+    <string name="interaction_delete_selection_title">删除图像</string>
+    <string name="interaction_delete_selection_sub_title">您确实要永久删除选定的图像吗？</string>
+
+    <!-- 删除本地模型提示 -->
+    <string name="interaction_delete_local_model_title">删除模型</string>
+    <string name="interaction_delete_local_model_sub_title">您确定要删除模型 "%1$s" 吗？</string>
+
+    <!-- 清除绘画提示 -->
+    <string name="interaction_in_paint_clear_title">清除绘画</string>
+    <string name="interaction_in_paint_clear_sub_title">您确定要清除绘画吗？</string>
+
+    <string name="interaction_background_scheduled_title">后台生成已安排</string>
+    <string name="interaction_background_scheduled_sub_title">后台 AI 生成任务已创建。\n\n在某些情况下，系统可能会延迟启动后台工作。\n\n您将收到有关生成开始、进度和完成的通知。</string>
+
+    <string name="interaction_background_running_title">后台生成运行中</string>
+    <string name="interaction_background_running_sub_title">目前已有一个生成过程在后台运行，请等待其完成。</string>
+
+    <!-- 画廊提示 -->
+    <string name="gallery_empty_title">没有内容…</string>
+    <string name="gallery_empty_sub_title">尝试生成一些内容，您将在这里看到您的图像！</string>
+
+    <!-- 状态提示 -->
+    <string name="status_connected">⚡️ 已连接</string>
+    <string name="status_disconnected">️❌ 已断开</string>
+    <string name="status_communicating">️ 正在通信…</string>
+
+    <!-- 错误提示 -->
+    <string name="error_title">错误</string>
+    <string name="error_empty">字段不能为空</string>
+    <string name="error_empty_url">服务器 URL 不应为空</string>
+    <string name="error_empty_field">字段不应为空</string>
+    <string name="error_invalid">无效输入</string>
+    <string name="error_invalid_scheme">服务器 URL 应以<b>http://</b>或<b>https://</b>开头</string>
+    <string name="error_invalid_port">端口范围应为 0 至 65535</string>
+    <string name="error_invalid_url">无效的服务器 URL</string>
+    <string name="error_localhost_url">您不能使用本地主机 (127.0.0.1)URL 来连接到服务器。</string>
+    <string name="error_min_size">最小尺寸为 %1$s</string>
+    <string name="error_max_size">最大尺寸为 %1$s</string>
+    <string name="error_size_multiple">尺寸必须能被 %1$s 整除</string>
+    <string name="error_download_fail">下载失败</string>
+    <string name="error_generic">处理您的请求时发生错误，请稍后再试。</string>
+
+    <!-- 通知 -->
+    <string name="notification_pending_title">生成待定…</string>
+
+    <string name="notification_started_title">背景生成已开始！</string>
+
+    <string name="notification_running_title">生成过程正在运行…</string>
+    <string name="notification_running_sub_title">请等待，直至生成完成。</string>
+
+    <string name="notification_cancel_title">生成已取消</string>
+    <string name="generation_background_gpu_unavailable">此设备不支持后台 GPU 生成。请关闭后台生成，以便在 SDAI 打开时运行此模型。</string>
+
+    <string name="notification_finish_title">生成完成 🤩</string>
+    <string name="notification_finish_sub_title">单击此处打开应用程序。</string>
+
+    <string name="notification_fail_title">生成失败 😞</string>
+    <string name="notification_fail_sub_title">单击此处打开应用程序。</string>
+
+    <!-- 本地自定义模型 -->
+    <string name="model_local_custom_switch">加载自定义模型</string>
+    <string name="model_local_permission_title">要加载自定义模型，请允许 SDAI 访问所选文件。</string>
+    <string name="model_local_permission_button">设置权限</string>
+    <string name="model_local_path_header">模型路径</string>
+    <string name="model_local_path_title">本地模型文件夹路径</string>
+    <string name="model_local_path_button">选择文件夹</string>
+
+    <string name="model_local_custom_title">要使用本地自定义模型，请将其放置在手机存储中的本地文件夹。</string>
+    <string name="model_local_permission_header">权限</string>
+    <string name="model_local_custom_sub_title">最终的文件夹结构应该是：</string>
+
+    <!-- 调试菜单 -->
+    <string name="debug_section_main">调试</string>
+    <string name="debug_section_work_manager">工作管理器 API</string>
+    <string name="debug_section_qa">QA 操作</string>
+    <string name="debug_action_unlock">开发者模式已解锁！</string>
+    <string name="debug_action_logger">查看日志</string>
+    <string name="debug_action_logger_clear">清除所有日志</string>
+    <string name="debug_action_work_restart_txt2img">重新启动最后一个 txt2img 任务</string>
+    <string name="debug_action_work_restart_img2img">重新启动最后一个 img2img 任务</string>
+    <string name="debug_action_work_cancel_all">取消所有工作程序</string>
+    <string name="debug_action_ld_allow_cancel">允许中断生成</string>
+    <string name="debug_action_ld_scheduler">进程调度程序</string>
+    <string name="debug_action_bad_base64">在数据库中插入错误的 Base64</string>
+    <string name="debug_logger_empty">未找到日志。</string>
+
+    <!-- 附加内容提示 -->
+    <string name="extras_empty_title">这里什么都没有…</string>
+    <string name="extras_empty_sub_title_lora">在%1$s服务器上添加一些内容到：\n\n%2$s</string>
+    <string name="extras_empty_sub_title_hypernet">在%1$s服务器上添加一些内容到：\n\n%2$s</string>
+    <string name="extras_empty_sub_title_embedding">在%1$s服务器上添加一些内容到：\n\n%2$s</string>
+
+    <!-- 修复模式标题 -->
+    <string name="in_paint_title" translatable="false">修复</string>
+    <string name="in_paint_tab_1">绘制</string>
+    <string name="in_paint_tab_2">调整</string>
+
+    <!-- 修复模式选项 -->
+    <string name="in_paint_mode_masked">修复掩码</string>
+    <string name="in_paint_mode_not_masked">未掩码修复</string>
+
+    <string name="in_paint_mask_content_fill">填充</string>
+    <string name="in_paint_mask_content_original">原始</string>
+    <string name="in_paint_mask_content_latent_noise">潜空间噪声</string>
+    <string name="in_paint_mask_content_latent_nothing">潜空间零向量</string>
+
+    <string name="in_paint_area_whole">整张图片</string>
+    <string name="in_paint_area_only_masked">仅掩码</string>
+
+    <string name="donate_title_thanks">感谢这些了不起的人们提供的支持 ❤</string>
+    <string name="donate_bs_title">SDAI 是一款开源应用程序，它：</string>
+    <string name="donate_bs_sub_title">• 让您使用 AI 创建图像；\n• 让您自由选择生成供应商；\n• 无广告、无遥测，无监控；\n• 是一款开源软件；\n• 欢迎您免费使用。</string>
+
+    <string name="permission_storage">存储</string>
+    <string name="permission_notifications">通知</string>
+
+    <string name="premission_rationale_title">缺少权限。</string>
+    <string name="premission_rationale_sub_title">请在应用程序设置中允许 %1$s 权限。</string>
+
+    <string name="scheduler_main">主线程</string>
+    <string name="scheduler_io">I/O 线程</string>
+    <string name="scheduler_computation">计算</string>
+    <string name="scheduler_single_thread">单线程</string>
+
+    <string name="on_boarding_page_universal_title">[SDAI]\nAI 图像生成器。</string>
+    <string name="on_boarding_page_universal_subtitle">通过远程提供方和流畅的移动流程创建图像。</string>
+    <string name="on_boarding_page_universal_create">创建图像</string>
+    <string name="on_boarding_page_universal_connect">连接提供方</string>
+    <string name="on_boarding_page_universal_android">Android</string>
+    <string name="on_boarding_page_universal_ios">iOS</string>
+    <string name="on_boarding_page_form_title">高级 [AI 图像]\n生成功能。</string>
+    <string name="on_boarding_page_local_title">[离线]生成\n本地扩散。</string>
+    <string name="on_boarding_page_core_ml_title">[离线] Silicon Diffusion\n生成。</string>
+    <string name="on_boarding_page_ui_title">自定义应用程序，\n让它成为[您的]！</string>
+    <string name="on_boarding_page_provider_title">[自由]选择\n代提供商。</string>
+
+    <string name="report_title">举报图片</string>
+    <string name="report_submit">提交举报</string>
+    <string name="report_description">举报描述</string>
+    <string name="report_sent">您的举报已发送!</string>
+    <string name="report_done">返回</string>
+
+    <string name="report_reason_inappropriate_content">不适当内容</string>
+    <string name="report_reason_violence">暴力</string>
+    <string name="report_reason_hateful_speech">仇恨言论</string>
+    <string name="report_reason_intellectual">知识产权侵犯</string>
+    <string name="report_reason_adult">成人内容</string>
+    <string name="report_reason_other">其他</string>
+
+    <string name="settings_item_benchmark">基准测试</string>
+    <string name="title_benchmark">基准测试</string>
+    <string name="benchmark_run">运行基准测试</string>
+    <string name="benchmark_running">正在测试…</string>
+    <string name="benchmark_running_title">正在运行基准测试</string>
+    <string name="benchmark_running_sub_title">正在测量安全的类推理 CPU 和内存负载。</string>
+    <string name="benchmark_no_results">暂无结果</string>
+    <string name="benchmark_score">设备分数</string>
+    <string name="benchmark_estimated_time_value">预计生成时间：%1$s 秒</string>
+    <string name="benchmark_estimated_time_short">预计时间</string>
+    <string name="benchmark_seconds">%1$s 秒</string>
+    <string name="benchmark_last_run">上次运行</string>
+    <string name="benchmark_device">设备</string>
+    <string name="benchmark_hardware">硬件</string>
+    <string name="benchmark_capabilities">加速能力</string>
+    <string name="benchmark_no_capabilities">未检测到专用硬件加速 API。</string>
+    <string name="benchmark_available">可用</string>
+    <string name="benchmark_unavailable">不可用</string>
+    <string name="benchmark_backend_supported">支持</string>
+    <string name="benchmark_backend_unavailable">Backend 不可用</string>
+    <string name="benchmark_backend_not_validated">未验证</string>
+    <string name="benchmark_backend_not_recommended">不推荐</string>
+    <string name="benchmark_recommendations">推荐设置</string>
+    <string name="benchmark_recommendations_empty">运行基准测试以计算安全的本地生成设置。</string>
+    <string name="benchmark_provider_recommended_settings">%1$s 推荐设置</string>
+    <string name="benchmark_provider_not_recommended">不推荐</string>
+    <string name="benchmark_recommended">推荐</string>
+    <string name="benchmark_not_recommended">不推荐</string>
+    <string name="benchmark_status">状态</string>
+    <string name="benchmark_cpu">CPU</string>
+    <string name="benchmark_gpu">GPU</string>
+    <string name="benchmark_ram">RAM</string>
+    <string name="benchmark_vram">VRAM</string>
+    <string name="benchmark_os">系统</string>
+    <string name="benchmark_processors">核心数</string>
+    <string name="benchmark_recommended_size">尺寸</string>
+    <string name="benchmark_recommended_steps">步数</string>
+    <string name="benchmark_recommended_cfg">CFG scale</string>
+    <string name="benchmark_recommended_providers">提供方</string>
+    <string name="benchmark_recommended_background">后台生成</string>
+    <string name="benchmark_recommended_backend">SDXL backend</string>
+    <string name="benchmark_share_results">分享基准测试结果</string>
+    <string name="benchmark_unknown">未知</string>
+    <string name="benchmark_mb">%1$s MB</string>
+    <string name="benchmark_error_generic">无法运行基准测试。</string>
+    <string name="benchmark_first_local_generation_title">运行基准测试？</string>
+    <string name="benchmark_first_local_generation_text">您正在首次尝试运行设备端生成。是否要运行基准测试来确定推荐参数？</string>
+    <string name="benchmark_exceeded_title">继续使用这些设置？</string>
+    <string name="benchmark_exceeded_text">所选设置超过了基准测试推荐值。设备可能内存不足，或本地生成可能失败。</string>
+    <string name="benchmark_exceeded_do_not_ask">不再询问</string>
+    <string name="benchmark_limit_image_size">图像尺寸高于推荐值。</string>
+    <string name="benchmark_limit_sampling_steps">采样步数高于推荐值。</string>
+    <string name="benchmark_limit_batch_count">Batch 大小高于推荐值。</string>
+    <string name="benchmark_limit_hires_fix">不建议在此设备上使用高分辨率修复。</string>
+    <string name="benchmark_limit_provider">所选本地提供方不推荐用于此设备。</string>
+    <string name="benchmark_limit_backend">所选 SDXL backend 与基准测试推荐不同。</string>
+    <string name="benchmark_issue_platform_unsupported">当前平台不支持此提供方。</string>
+    <string name="benchmark_issue_low_memory">内存不足，无法稳定进行本地生成。</string>
+    <string name="benchmark_issue_low_score">基准测试分数低于此提供方的安全阈值。</string>
+    <string name="benchmark_issue_onnx_slow_low_memory">在此低内存级别设备上，ONNX 仅建议使用小尺寸。</string>
+    <string name="benchmark_issue_mediapipe_unstable_low_memory">MediaPipe 不推荐用于此低内存/Adreno 级别设备，因为它可能立即崩溃。</string>
+    <string name="benchmark_issue_sdxl_tiny_experimental_only">SDXL 在此处可能只能作为 tiny experimental CPU 运行，因此不推荐。</string>
+    <string name="benchmark_issue_sdxl_backend_not_validated">检测到 Vulkan API，但安全基准测试未验证 SDXL Vulkan backend。</string>
+    <string name="benchmark_issue_accelerator_api_not_available">未找到所需的加速 API。</string>
+    <string name="settings_generation_timeout">生成超时</string>
+    <string name="settings_generation_timeout_description">每个在线 AI 图像生成请求的最长等待时间。适用于新请求。</string>
+    <string name="settings_generation_timeout_minutes">%1$s 分钟</string>
+    <string name="settings_generation_timeout_unlimited">无限制</string>
+    <string name="settings_connection_timeout">连接超时</string>
+    <string name="settings_connection_timeout_description">提供商连接设置和元数据请求的时间限制。适用于新请求。</string>
+    <string name="settings_connection_timeout_ios_description">限制提供商连接设置和元数据请求的时间。iOS 自动管理底层连接时长。</string>
+    <string name="srv_type_open_ai_compatible">OpenAI 兼容服务</string>
+    <string name="open_ai_compatible_help">通过 OpenAI 图像 API 连接图像服务器或代理。请输入完整的 API 前缀，例如 https://host/prefix/v1。API 密钥可选。支持的模型和尺寸由服务器决定。</string>
+    <string name="open_ai_compatible_url">API 基础 URL（包含 /v1）</string>
+    <string name="open_ai_compatible_optional_key">API 密钥（可选）</string>
+    <string name="open_ai_compatible_unverified_title">连接未经验证</string>
+    <string name="open_ai_compatible_unverified_text">服务器不支持模型列表查询。配置已保存，但尚未验证图像生成功能。请在生成页面输入图像模型 ID。</string>
+    <string name="open_ai_compatible_model">图像模型 ID</string>
+    <string name="open_ai_compatible_model_required">请输入图像模型 ID。</string>
+    <string name="open_ai_compatible_positive_size">请输入正整数像素尺寸。</string>
+    <string name="open_ai_compatible_img2img_unsupported">此服务仅支持文生图。</string>
+    <string name="open_ai_compatible_http_auth">身份验证失败。请检查 API 密钥和服务器权限。</string>
+    <string name="open_ai_compatible_http_rate">已达到服务器请求频率或账户限额。请稍后重试。</string>
+    <string name="open_ai_compatible_http_request">服务器拒绝了请求。请检查模型、尺寸和提示词。</string>
+    <string name="open_ai_compatible_http_server">图像服务器发生错误。请稍后重试。</string>
+    <string name="open_ai_compatible_http_error">服务器请求失败（HTTP %1$d）。</string>
+    <string name="open_ai_compatible_image_failure">无法接收或解码图像。请检查服务器后重试。</string>
+    <string name="srv_type_open_ai_oauth">ChatGPT OAuth</string>
+    <string name="open_ai_oauth_help">使用 ChatGPT 登录并直接生成图像。需要在账户或工作区中启用设备代码登录。此非官方集成可能发生变化。</string>
+    <string name="open_ai_oauth_login">使用 ChatGPT 登录</string>
+    <string name="open_ai_oauth_logout">退出登录</string>
+    <string name="open_ai_oauth_signed_in">已登录。点击连接以使用此账户。</string>
+    <string name="open_ai_oauth_open_browser">打开登录页面</string>
+    <string name="open_ai_oauth_code_help">仅将此代码用于您在 SDAI 中发起的登录。代码在 15 分钟后过期。</string>
+    <string name="open_ai_oauth_waiting">正在等待授权…</string>
+    <string name="open_ai_oauth_login_required">请先在服务商设置中使用 ChatGPT 登录。</string>
+    <string name="open_ai_oauth_unavailable">设备代码登录不可用。请在 ChatGPT 安全设置中启用，或联系工作区管理员。</string>
+    <string name="open_ai_oauth_expired">登录代码已过期。请重新登录。</string>
+    <string name="open_ai_oauth_identity_changed">账户或服务商已更改。请重新开始生成。</string>
+    <string name="open_ai_oauth_storage_error">受保护的账户存储不可用。请解锁设备后重试。</string>
+    <string name="open_ai_oauth_error">ChatGPT 请求失败。请检查网络、账户访问权限和图像尺寸，然后重试。</string>
+    <string name="open_ai_oauth_reset">重置本地会话</string>
+    <string name="error_samplers_unavailable">无法加载采样方法。请检查服务器连接后重试。</string>
+    <string name="error_seed_format">请输入非负整数或 -1，也可留空。</string>
+    <string name="error_seed_max">种子值不能大于 %1$s。</string>
+    <string name="auth_storage_unavailable">已保存的凭据暂时不可用。请解锁设备后重试。</string>
+    <string name="auth_storage_unreadable">无法读取已保存的凭据。请重试，或重置凭据后重新输入。</string>
+    <string name="auth_storage_write_failed">无法保存凭据。请在连接前重试。</string>
+    <string name="auth_storage_reset">重置已保存的凭据</string>
+    <string name="auth_storage_reset_confirm">要删除已保存的 Basic Auth 凭据吗？您需要重新输入。模型、图像、其他设置和 ChatGPT 登录状态将保留。</string>
+
+    <string name="ui_diagnostics_title">界面诊断</string>
+    <string name="ui_diagnostics_capture">记录界面诊断</string>
+    <string name="ui_diagnostics_reset">重置记录</string>
+    <string name="ui_diagnostics_share">分享记录</string>
+
+    <string name="native_generation_engine_unknown">本地引擎</string>
+    <string name="native_generation_busy">另一个本地生成任务仍在停止中。请稍候再试。</string>
+    <string name="native_generation_connection">本地引擎无法启动，请重试。</string>
+    <string name="native_generation_process_died">本地引擎意外停止。请重试，或检查模型和后端设置。</string>
+    <string name="native_generation_unresponsive">本地引擎停止响应。请重试，或检查模型和后端设置。</string>
+    <string name="native_generation_engine_failed">本地引擎无法完成生成。请检查模型和后端设置后重试。</string>
+    <string name="native_generation_invalid_result">本地引擎返回了无效图像，请重试。</string>
+    <string name="native_generation_interrupted">生成尚未完成便被中断。准备好后请重试。</string>
+    <string name="native_generation_failure_context">%1$s：%2$s</string>
+    <string name="native_generation_stage_preparing">正在准备模型…</string>
+    <string name="native_generation_stage_tokenizing">正在编码提示词…</string>
+    <string name="native_generation_stage_denoising">正在生成图像…</string>
+    <string name="native_generation_stage_decoding">正在解码图像…</string>
+    <string name="native_generation_stage_running">图像引擎正在运行…</string>
+    <string name="native_generation_stage_writing_result">正在保存结果…</string>
+
+    <string name="srv_type_easy_diffusion">Easy Diffusion</string>
+    <string name="easy_diffusion_subtitle">在自己的 Easy Diffusion 服务器上生成图像。</string>
+    <string name="easy_diffusion_setup_hint">在 Easy Diffusion 设置中启用网络共享，保存并重启。输入计算机的局域网地址，例如 http://192.168.1.10:9000。此连接不使用密码。</string>
+    <string name="easy_diffusion_sampler">采样器：DDIM（固定）</string>
+    <string name="easy_diffusion_models_failed">无法加载模型。请检查连接并刷新。</string>
+    <string name="easy_diffusion_models_empty">请在服务器上安装 SD1.5 模型，刷新列表并选择模型。</string>
+    <string name="easy_diffusion_refresh_models">刷新模型</string>
+    <string name="easy_diffusion_failure">Easy Diffusion 无法完成请求。请检查服务器、连接和所选模型，然后重试。</string>
+    <string name="easy_diffusion_timeout">Easy Diffusion 已超时。请检查服务器和超时设置后重试。如果提交未获确认，则服务器上的完成状态未知。</string>
+    <string name="easy_diffusion_submission_unknown">Easy Diffusion 提交未获确认，服务器上的完成状态未知。请先检查服务器再重试。</string>
+
+    <!-- MNN SD 1.5 -->
+    <string name="srv_type_mnn">MNN SD 1.5</string>
+    <string name="hint_mnn_profile">单张 512×512 图像，PNDM，CFG 7.5，1–50 步。支持 CPU 或 OpenCL。</string>
+    <string name="hint_mnn_profile_ios">单张512×512图像，PNDM，CFG 7.5，1–50步。CPU或Metal。</string>
+    <string name="hint_mnn_backend">MNN 后端</string>
+    <string name="settings_usage_summary_models_mnn">MNN 模型</string>
+    <string name="local_catalog_error_title">无法加载模型</string>
+    <string name="local_catalog_error_body">请检查网络连接后重试。本地模型仍可使用。</string>
+    <string name="local_catalog_empty_title">暂无可用模型</string>
+    <string name="local_catalog_empty_body">请稍后重试刷新目录。</string>
+    <string name="download_all">全部下载</string>
+    <string name="download_cancel_all">取消全部下载</string>
+    <string name="download_switch_title">切换下载？</string>
+    <string name="download_switch_message">正在下载其他提供商的模型。切换将停止这些下载，并开始下载此提供商的模型。已完成的模型会保留。</string>
+    <string name="download_switch_confirm">切换</string>
+    <string name="loading">加载中</string>
+    <string name="notification_download_finish_title">下载完成 🤩</string>
+    <string name="notification_download_fail_title">下载失败 😞</string>
+    <string name="notification_download_cancel_title">下载已取消</string>
+    <string name="backup_title">备份与恢复</string>
+    <string name="backup_category_providers">提供商配置</string>
+    <string name="backup_category_gallery">图库与历史记录</string>
+    <string name="backup_category_network">网络统计</string>
+    <string name="backup_category_settings">应用设置</string>
+    <string name="backup_items">%1$s 项</string>
+    <string name="backup_unavailable">为空或此版本不支持</string>
+    <string name="backup_provider_choices">提供商选项</string>
+    <string name="backup_create_description">选择要备份的数据。不包含模型文件。</string>
+    <string name="backup_secrets_warning">提供商备份包含 API 密钥和密码。此文件未加密，请妥善保管。</string>
+    <string name="backup_restore_description">选择备份后选择要恢复的内容。图库和网络数据会累加，所选应用设置会被替换。</string>
+    <string name="backup_choose_file">选择备份文件</string>
+    <string name="backup_archive_details">SDAI %1$s · %2$s</string>
+    <string name="backup_created_at">创建时间：%1$s</string>
+    <string name="backup_skipped">已跳过或不支持：%1$s</string>
+    <string name="backup_welcome_title">带上您的 SDAI 数据</string>
+    <string name="backup_welcome_description">有备份吗？选择提供商前恢复提供商配置、图库和偏好设置。您也可以全新开始。</string>
+    <string name="backup_restore_from_file">从备份恢复</string>
+    <string name="backup_continue">继续</string>
+    <string name="backup_working">正在处理备份…</string>
+    <string name="backup_done">完成</string>
+    <string name="backup_restore">恢复所选数据</string>
+    <string name="backup_create">创建备份</string>
+    <string name="backup_create_tab">创建</string>
+    <string name="backup_restore_tab">恢复</string>
+    <string name="backup_error">无法完成。请检查文件及可用存储空间后重试。</string>
+    <string name="backup_canceled">已取消。已完成恢复的部分将保留。</string>
+    <string name="backup_exported">备份已保存</string>
+    <string name="backup_partial">恢复已停止。已完成的部分将保留，重试将继续恢复其余部分。</string>
+    <string name="backup_restored">所选数据已恢复</string>
+    <string name="backup_conflict_title">替换提供商设置？</string>
+    <string name="backup_conflict_description">恢复将替换以下提供商的已保存设置：%1$s。当前提供商的选择将保持不变。</string>
+    <string name="backup_replace_providers">替换提供商设置</string>
+    <string name="backup_cancel">取消</string>
+    <string name="backup_shared_credentials_retained">为保留未选提供商的设置，共用凭据未更改：%1$s。</string>
+    <string name="settings_item_dim_screen">调暗屏幕</string>
+    <string name="settings_item_dim_screen_warning">*仅在关闭后台生成时才会调暗屏幕。</string>
+
+    <string name="settings_item_performance_overlay">性能监视器</string>
+    <string name="performance_cpu">CPU</string>
+    <string name="performance_ram">内存</string>
+    <string name="performance_memory_value">%1$s / %2$s MiB</string>
+    <string name="performance_this_app">此应用</string>
+    <string name="performance_total">总计</string>
+    <string name="gallery_info_field_provider">提供商</string>
+    <string name="gallery_info_field_acceleration">加速模式</string>
+    <string name="gallery_info_field_duration">生成时间</string>
+    <string name="gallery_info_acceleration_none">无</string>
+    <string name="gallery_info_field_device">设备</string>
+    <string name="gallery_info_field_os">操作系统</string>
+    <string name="action_choose_generation">选择生成结果</string>
+    <string name="title_generation_options">生成选项</string>
+    <string name="title_generation_history">生成历史</string>
+    <string name="action_show_help">显示“%1$s”的帮助</string>
+    <string name="settings_help_beta">此功能仍在完善中，可能出现意外行为。不同设备和服务提供方的结果可能有所不同。</string>
+    <string name="settings_help_server_header">设置 SDAI 如何连接生成服务以及处理生成请求。</string>
+    <string name="settings_help_configuration">选择生成服务，并配置连接或本地模型。</string>
+    <string name="settings_help_backup">将选定设置和图库数据保存到备份文件，或从中恢复。不包含模型文件。</string>
+    <string name="settings_help_benchmark">检测设备性能，获取本地生成的配置建议。</string>
+    <string name="settings_help_credits">显示已连接的 Stability AI 账户报告的剩余额度。</string>
+    <string name="settings_help_connection_timeout">设置连接服务或加载其配置数据时的等待时间。连接较慢时可增加此时间。</string>
+    <string name="settings_help_generation_timeout">限制生成请求的运行时间。选择无限制后，会等待完成或由您取消。</string>
+    <string name="settings_help_model">选择当前服务生成新图像时使用的模型。</string>
+    <string name="settings_help_nnapi">尝试为 ONNX 模型使用 Android 神经网络加速。关闭后使用 CPU；部分设备可能不支持加速，或速度反而更慢。</string>
+    <string name="settings_help_background_generation">允许离开应用后继续生成。关闭后在前台生成。系统可能延迟或暂停后台任务。</string>
+    <string name="settings_help_debug_menu">打开用于排查问题的诊断工具。这些高级控制项可能改变应用的行为。</string>
+    <string name="settings_help_app_header">设置 SDAI 如何保存图像、显示生成进度以及使用设备资源。</string>
+    <string name="settings_help_performance_overlay">在生成对话框中显示 CPU 和内存图表。关闭后隐藏图表。</string>
+    <string name="settings_help_dim_screen">前台生成时调暗屏幕。触摸屏幕可恢复亮度；关闭此项后保持正常亮度。</string>
+    <string name="settings_help_monitor_connection">自动检查与已配置服务器的连接。关闭后停止自动检查。</string>
+    <string name="settings_help_auto_save">自动将生成的图像保存在应用内图库。关闭后需手动保存。后台生成始终保存结果。</string>
+    <string name="settings_help_media_store">图像添加到应用内图库时，也在设备共享存储中保存一份。关闭后，新保存的图像仅保留在 SDAI 内。</string>
+    <string name="settings_help_tagged_input">将提示词作为独立标签编辑。关闭后使用普通文本框。</string>
+    <string name="settings_help_advanced_default">展开生成选项时直接显示高级控制项。关闭后，使用单独的按钮显示或隐藏高级选项。</string>
+    <string name="settings_help_storage_usage">查看图库图像、缓存和已下载目录模型占用的空间。自定义模型文件不计入其中。</string>
+    <string name="settings_help_network_usage">按服务查看 SDAI 记录的网络流量。不包含其他应用的流量。</string>
+    <string name="settings_help_look_header">个性化设置应用语言、图库布局和颜色。</string>
+    <string name="settings_help_language">选择应用标签和消息使用的语言。</string>
+    <string name="settings_help_gallery_grid">选择缩略图密度。布局越密集，屏幕上显示的图像越多、尺寸越小。列数会根据可用宽度自动调整。</string>
+    <string name="settings_help_dynamic_colors">在支持的设备上使用壁纸颜色。关闭后使用应用内选择的颜色。</string>
+    <string name="settings_help_system_dark">跟随设备的浅色或深色外观。关闭后可在这里自行选择。</string>
+    <string name="settings_help_manual_dark">在应用中使用深色外观。关闭后使用浅色外观。</string>
+    <string name="settings_help_dark_palette">选择深色模式的背景色调。此项改变界面，不影响生成的图像。</string>
+    <string name="settings_help_accent_color">选择应用按钮和控件的强调色。</string>
+    <string name="settings_help_community_header">查找 SDAI 新闻、社区讨论和项目网站。</string>
+    <string name="settings_help_telegram">打开 SDAI Telegram 社区，关注更新并参与讨论。</string>
+    <string name="settings_help_discord">打开 SDAI Discord 社区，讨论应用并分享想法。</string>
+    <string name="settings_help_linked_in">打开 SDAI LinkedIn 页面，查看项目新闻与更新。</string>
+    <string name="settings_help_project_website">打开项目网站，查看应用信息、下载和文档。</string>
+    <string name="settings_help_developer_website">打开开发者网站，了解 SDAI 的开发者及其其他作品。</string>
+    <string name="settings_help_info_header">查找帮助、项目信息以及支持 SDAI 的方式。</string>
+    <string name="settings_help_donate">查看支持 SDAI 开发的方式。捐赠完全自愿。</string>
+    <string name="settings_help_onboarding">重新查看入门介绍，了解如何开始使用应用。</string>
+    <string name="settings_help_faq">查看有关设置和使用 SDAI 的常见问题解答。</string>
+    <string name="settings_help_blog">阅读 SDAI 的版本说明、公告和文章。</string>
+    <string name="settings_help_report_problem">报告应用问题。请描述发生的情况以及复现步骤。</string>
+    <string name="settings_help_privacy">了解 SDAI 如何处理数据，以及使用应用时适用的条款。</string>
+    <string name="settings_help_license">阅读 SDAI 使用的开源许可证。</string>
+    <string name="settings_help_source_code">打开公开源代码，了解 SDAI 的工作方式或参与项目贡献。</string>
+    <string name="home_help_txt_to_img">使用当前的生成服务，根据文字描述生成图像。</string>
+    <string name="home_help_img_to_img">选择输入图像，并描述希望如何修改。可用选项取决于生成服务。</string>
+    <string name="home_help_gallery">浏览保存在应用中的生成记录。打开图像可查看详情、分享图像或复用生成参数。</string>
+    <string name="home_help_settings">管理生成服务、应用行为、外观和语言。存储、备份和支持选项也在这里。</string>
+    <string name="debug_help_section_logs">排查问题时，可查看应用日志或清除已存储的日志文件。</string>
+    <string name="debug_help_logs_view">打开应用日志查看器，检查记录的消息和错误。</string>
+    <string name="debug_help_logs_clear">删除已存储的应用日志文件。此操作无法撤销，但不会删除图像或设置。</string>
+    <string name="debug_help_section_diagnostics">记录有限的屏幕事件和界面性能计数，以帮助排查响应迟缓问题。</string>
+    <string name="debug_help_capture">开启后开始新的界面记录并清除上一次记录。关闭后停止记录，已收集的数据仍可分享。</string>
+    <string name="debug_help_capture_reset">清除已记录的界面事件和计数，不改变当前记录开关的状态。</string>
+    <string name="debug_help_capture_share">打开系统分享菜单，分享当前的界面诊断报告。由你选择发送位置，打开菜单不会自动发送。</string>
+    <string name="debug_help_section_work">通过重新启动上次保存的任务或取消已安排的任务，排查后台生成问题。</string>
+    <string name="debug_help_retry_txt">重新提交上次保存的文生图后台任务。这可能启动新的生成，并消耗服务额度或设备资源。</string>
+    <string name="debug_help_retry_img">重新提交上次保存的图生图后台任务。这可能启动新的生成，并消耗服务额度或设备资源。</string>
+    <string name="debug_help_cancel_work">请求取消应用的所有后台生成任务，包括排队中和正在运行的任务。</string>
+    <string name="debug_help_section_local">本地生成的旧版调试设置。当前引擎可能自行管理取消操作和运行线程。</string>
+    <string name="debug_help_allow_cancel">开启后，使用此设置的引擎允许可选的取消操作。关闭后，不会隐藏当前本地引擎内置的取消操作。</string>
+    <string name="debug_help_scheduler">保存旧版本地生成代码的线程偏好。当前本地引擎自行管理运行线程，不使用此设置。</string>
+    <string name="debug_help_section_qa">测试操作会故意创建异常的应用数据，以检查错误处理。请仅在排查问题时使用。</string>
+    <string name="debug_help_bad_image">向图库添加包含无效图像数据的测试记录。该记录会显示图像加载错误，不会更改现有图像。</string>
+    <string name="home_help_web_ui">在应用内打开已配置服务器的网页界面。可用功能和访问状态由该服务器决定。</string>
+    <string name="help_generation_history">选择已保存的生成记录，将其提示词和生成参数应用到此表单。应用后会替换当前表单中的值。</string>
+    <string name="help_provider_configuration">点按此卡片可打开配置、更换生成服务或更新其设置。</string>
+    <string name="help_input_photo">从设备中选择图像作为输入图像，保留当前提示词和生成选项。</string>
+    <string name="help_input_camera">打开相机拍摄新的输入图像，保留当前提示词和生成选项。</string>
+    <string name="help_input_saved_image">选择应用图库中的图像作为输入。仅应用图像，保留当前提示词和生成选项。</string>
+    <string name="help_input_random_image">从互联网下载随机图像作为输入，保留当前提示词和生成选项。</string>
+    <string name="help_swap_dimensions">交换输出宽度和高度，例如将 768×512 改为 512×768。输出形状会改变，输入图像保持不变。</string>
+    <string name="help_aspect_ratio">选择方形、竖向或横向等输出形状。表单会根据所选比例调整宽度和高度。</string>
+    <string name="help_lora">LoRA 是经过训练的小型模型扩展，可帮助描绘特定风格、角色或主题。选择服务器上已安装的兼容 LoRA，并在提示词中调整其影响强度。</string>
+    <string name="help_inversion">文本反演会生成嵌入：代表某种风格或概念的已学习关键词。将服务器上的嵌入添加到正向或负向提示词中，引导模型绘制或避免相关内容。</string>
+    <string name="help_hypernetwork">超网络是经过训练的小型网络，会改变兼容模型响应提示词的方式，常用于影响风格。选择服务器上已安装的超网络并调整强度。</string>
+    <string name="help_imagine">根据当前提示词、输入图像（如有）和生成选项创建图像。所选服务运行 AI 模型。远程服务会接收这些输入，并可能消耗额度。演示模式则返回示例图像。点按后启动任务。</string>
+    <string name="help_gallery_selection">选择多张图库图像，一起导出、删除、标记喜欢或模糊处理。在退出选择模式前，点按图像会选中它，而非打开详情。</string>
+    <string name="help_gallery_browse">如果平台支持，打开设备上存放已导出图像的文件夹。</string>
+    <string name="help_gallery_export_all">确认后，将应用图库中的所有图像及其生成详情打包为 ZIP 文件以供导出。图库较大时可能需要一些时间。</string>
+    <string name="help_gallery_delete_all">在永久移除应用图库中的所有图像及生成记录前请求确认。如需保留，请先导出备份。</string>
+    <string name="help_detail_export">为当前显示的图像打开系统分享菜单。在原始图像标签页中，会分享原始输入图像。由你选择保存或发送的位置。</string>
+    <string name="help_detail_report">打开此图像的举报表单，发送前可检查举报内容。</string>
+    <string name="help_detail_like">在图库中将此图像标记为喜欢，再次点按可取消标记。</string>
+    <string name="help_detail_txt2img">将此生成记录的提示词和参数填入文生图表单，替换当前表单值。由你决定何时开始生成。</string>
+    <string name="help_detail_img2img">将此图像及其记录的生成参数填入图生图表单。在原始图像标签页中，则复用原始输入图像。此操作会替换当前表单值。</string>
+    <string name="help_detail_blur">切换此图像在应用中的隐私模糊效果，原始图像保持不变。</string>
+    <string name="help_detail_prompt">通过系统分享菜单，以文本形式分享提示词和记录的生成详情。由你选择接收应用或联系人。</string>
+    <string name="help_detail_delete">在永久移除应用图库中的此图像及其生成记录前请求确认。</string>
+    <string name="help_detail_image_tab">查看生成的输出图像。滑动浏览已保存的图像，并放大查看细节。</string>
+    <string name="help_detail_original_tab">查看此次图生图使用的原始输入图像。</string>
+    <string name="help_detail_info_tab">查看保存的提示词、尺寸、模型及其他生成详情。信息是否完整取决于创建图像时可获取的数据。</string>
+    <string name="help_setup_instructions">在浏览器中打开服务器设置指南，了解如何启用服务器 API 以供 SDAI 连接。</string>
+    <string name="help_setup_demo">开启后，应用使用示例图像演示功能，忽略提示词且不运行 AI 生成。关闭后，使用你自己的服务器地址进行实际生成。</string>
+    <string name="help_setup_default_key">开启后使用 AI Horde 的共享匿名密钥；关闭后可输入自己的账户密钥。使用匿名密钥的请求可能具有较低优先级。</string>
+    <string name="help_setup_about">在浏览器中打开此服务的网站，了解图像服务和账户要求。</string>
+    <string name="help_setup_get_key">在浏览器中打开 AI Horde 注册页面，创建账户并获取自己的 API 密钥。</string>
+    <string name="help_setup_custom_model">开启后可选择自己的兼容模型文件；关闭后显示目录模型。原始自定义模型文件保留在所选文件夹中。</string>
+    <string name="demo_explanation_title">开始演示模式之前</string>
+    <string name="demo_explanation_body">演示模式让你通过示例图像了解 SDAI 的功能。它不会根据提示词创建新图像，因此图片不会与你输入的文字相符。\n\n要通过 AUTOMATIC1111 进行实际生成，需要运行 AUTOMATIC1111 WebUI 服务器，即在你的电脑或其他主机上运行图像模型的程序。请关闭演示模式并输入该服务器的地址。你也可以在“选择服务”步骤中选择其他生成服务。</string>
+    <string name="demo_explanation_understand">我了解演示模式不使用 AI，其示例图像不会与我的提示词相符。</string>
+    <string name="demo_explanation_feedback">我同意不因演示图像与提示词不符，就发布误称应用无法正常工作的评论或问题报告。</string>
+    <string name="demo_explanation_continue">同意并继续</string>
+    <string name="demo_explanation_close">关闭对话框并停用演示模式</string>
+    <string name="app_update_title">有可用更新</string>
+    <string name="app_update_message">版本 %1$s 已发布。是否打开下载页面？</string>
+    <string name="app_update_action">更新</string>
+    <string name="app_update_later">稍后</string>
+
+    <string name="civitai_title">Civitai</string>
+    <string name="civitai_account">账户</string>
+    <string name="civitai_key_help">也可以使用具有读取个人资料和发布媒体权限的 Civitai API 密钥连接。</string>
+    <string name="civitai_api_key">API 密钥</string>
+    <string name="civitai_connect">使用 API 密钥连接</string>
+    <string name="civitai_get_key">管理 Civitai API 密钥</string>
+    <string name="civitai_disconnect">断开账户连接</string>
+    <string name="civitai_enable">启用</string>
+    <string name="civitai_auto_upload">自动上传生成的图像</string>
+    <string name="civitai_public_notice">新生成的图像、提示词、生成设置和已记录的设备信息将公开发布到 Civitai，并注明使用 SDAI。已有图库图像和输入图像不会自动上传。</string>
+    <string name="civitai_history">上传历史</string>
+    <string name="civitai_history_empty">尚未通过 SDAI 上传图像。</string>
+    <string name="civitai_failure">无法完成 Civitai 操作。请检查网络连接和账户权限。如果可能已创建帖子，请先检查 Civitai，再决定是否重试。</string>
+    <string name="civitai_sign_in">使用 Civitai 登录</string>
+    <string name="civitai_action_help">将此生成图像及其设置发布到 Civitai，并注明使用 SDAI。上传后再次点击可打开帖子。</string>
+    <string name="civitai_login_required">您尚未登录 Civitai。是否打开 Civitai 设置并连接账户？</string>
+    <string name="civitai_success">图像已上传到 Civitai。处理期间可能暂时不可见。再次点击 Civitai 按钮可打开帖子。</string>
+    <string name="settings_header_integrations">集成</string>
+    <string name="settings_help_integrations_header">连接外部服务，并打开已配置服务器的网页界面。</string>
+    <string name="settings_help_web_ui">在应用内打开已配置服务器的网页界面。可用功能和访问状态由该服务器决定。</string>
+    <string name="settings_help_civitai">管理 Civitai 账户、自动上传和上传历史记录。</string>
+    <string name="civitai_upload_uploading">正在上传…</string>
+    <string name="civitai_upload_published">已发布</string>
+    <string name="civitai_upload_failed">上传失败 — 打开 Civitai</string>
+    <string name="civitai_upload_uncertain">无法确认上传 — 请检查 Civitai</string>
+    <string name="backup_category_civitai">Civitai</string>
+
+    <string name="faq_title">常见问题</string>
+    <string name="faq_search">搜索常见问题</string>
+    <string name="faq_no_results">没有符合搜索和筛选条件的问题。</string>
+    <string name="faq_load_error">无法加载常见问题。请检查网络连接并重试。</string>
+    <string name="faq_cached">正在显示已保存的答案。暂时无法获取最新常见问题。</string>
+    <string name="faq_show_answer">显示答案</string>
+    <string name="faq_hide_answer">隐藏答案</string>
+    <string name="blog_title">博客</string>
+    <string name="blog_cached">正在显示已保存的博客。</string>
+    <string name="blog_load_error">无法加载博客。</string>
+    <string name="blog_post_missing">这篇文章暂不可用。</string>
+    <string name="blog_share_post">分享文章</string>
+    <string name="blog_share_error">无法打开分享菜单。</string>
+    <string name="generation_configuration">生成配置</string>
+    <string name="upscaler_configuration">放大器配置</string>
+    <string name="upscaler_title">放大器</string>
+    <string name="upscaler_action">放大</string>
+    <string name="upscaler_local_provider">ESRGAN</string>
+    <string name="upscaler_provider_help">AI 图像放大可提高分辨率，并增强边缘和细节。既可用于已有图像，也可作为图像生成后的最后一步。</string>
+    <string name="upscaler_mnn_provider">MNN</string>
+    <string name="upscaler_tag_tiled_inference">分块推理</string>
+    <string name="upscaler_esrgan_description">ESRGAN 在设备上使用 AI 放大图像，并增强边缘和细节。既可用于已有图像，也可在图像生成后使用。</string>
+    <string name="upscaler_mnn_description">MNN 在设备上使用 AI 放大图像，并增强边缘和细节。既可用于已有图像，也可在图像生成后使用。</string>
+    <string name="upscaler_unavailable">此平台没有可用的放大器。</string>
+    <string name="upscaler_model">放大模型</string>
+    <string name="upscaler_pipeline_toggle">放大生成的图像</string>
+
+    <string name="upscaler_setup_required">请在放大器配置中选择已下载的模型。</string>
+    <string name="upscaler_retry">重试</string>
+    <string name="upscaler_limits">任一边超过 1024 像素的图像，需要确认后才会按比例缩小。</string>
+    <string name="upscaler_running">正在放大…</string>
+
+    <string name="settings_help_upscaler_configuration">选择图像放大服务提供商并配置其本地模型。</string>
+    <string name="upscaler_options">放大参数</string>
+    <string name="upscaler_provider">超分辨率提供方</string>
+    <string name="error_upscaler_generation_size">启用放大时，生成尺寸不能超过 1024 × 1024 像素。请缩小尺寸或关闭放大。</string>
+    <string name="upscaler_models">放大模型</string>
+    <string name="generation_provider">生成提供商</string>
+    <string name="upscaler_downscale_title">输入图像将缩小</string>
+    <string name="upscaler_downscale_message">放大器支持最大 1024 × 1024 像素的输入图像。图像将按比例缩小，使最长边为 1024 像素，同时保留完整画面。</string>
+    <string name="upscaler_continue">继续</string>
+    <string name="upscaler_scale_factor">缩放倍数</string>
+    <string name="donate_options_title">支持方式</string>
+    <string name="donate_network_label">网络：%1$s</string>
+    <string name="donate_copy_address">复制地址</string>
+    <string name="donate_address_copied">地址已复制</string>
+    <string name="donate_options_error">无法加载捐赠方式。</string>
+    <string name="donate_options_empty">目前暂无可用的捐赠方式。</string>
+    <string name="donate_supporters_tab">支持者</string>
+    <string name="donate_supporters_empty">暂无支持者致谢信息。</string>
+    <string name="donate_cached">正在显示已保存的捐赠方式，暂时无法获取最新选项。</string>
+    <string name="settings_item_music_break">音乐小憩</string>
+    <string name="settings_help_music_break">在 YouTube 上观看 D10G3N 的 SDAI 音乐视频。</string>
+    <string name="donate_support_explanation">捐赠有助于 SDAI 持续开发。无需捐赠即可使用所有功能。</string>
+    <string name="donate_tip_unavailable">支持购买目前不可用。</string>
+    <string name="donate_tip_error">商店无法完成此请求，请重试。</string>
+    <string name="donate_tip_pending">您的支持请求已提交给 Apple。</string>
+    <string name="donate_tip_thanks">感谢您支持 SDAI！</string>
+</resources>

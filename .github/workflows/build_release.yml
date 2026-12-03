@@ -1,0 +1,89 @@
+name: Build SDAI Offline APK
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build & Sign Full Release APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Check available disk space
+        run: df -h
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build Full Release APK
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleFullRelease \
+            --no-daemon \
+            -Dkotlin.native.ignoreDisabledTargets=true \
+            -Pkotlin.native.ignoreDisabledTargets=true
+
+      - name: Align, Sign and Verify APK
+        id: sign
+        run: |
+          set -euo pipefail
+          unsigned_apk="$(find app/android/build/outputs/apk/full/release -type f -name '*.apk' | head -n 1)"
+          if [[ -z "${unsigned_apk}" ]]; then
+            echo "No release APK found" >&2
+            find app/android/build/outputs/apk -type f >&2 || true
+            exit 1
+          fi
+          build_tools="$(ls -d "${ANDROID_HOME}"/build-tools/* | sort -V | tail -n 1)"
+          zipalign="${build_tools}/zipalign"
+          apksigner="${build_tools}/apksigner"
+          aapt2="${build_tools}/aapt2"
+          mkdir -p out
+          aligned_apk="out/sdai-offline-aligned.apk"
+          signed_apk="out/sdai-offline-studio-v1.0.0.apk"
+          "${zipalign}" -p -f 4 "${unsigned_apk}" "${aligned_apk}"
+          "${apksigner}" sign \
+            --ks signing/sdai-offline.jks \
+            --ks-key-alias sdai_offline \
+            --ks-pass pass:sdaioffline123 \
+            --key-pass pass:sdaioffline123 \
+            --out "${signed_apk}" \
+            "${aligned_apk}"
+          "${zipalign}" -c -v 4 "${signed_apk}" | tail -n 5
+          "${apksigner}" verify --verbose --print-certs "${signed_apk}"
+          if [[ -x "${aapt2}" ]]; then
+            "${aapt2}" dump badging "${signed_apk}" | head -n 5
+          fi
+          sha256sum "${signed_apk}" > "${signed_apk}.sha256"
+          ls -lh "${signed_apk}"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: "SDAI Offline Studio v1.0.0"
+          body: |
+            100% Offline AI Image Studio (based on SDAI-KMP) with:
+            - 4-part simple Front Page (Input Image, Prompt + All Quick Chips, Output Preview, Settings)
+            - 1-Tap ONNX Auto-Downloader (ChilloutMix, Absolute Reality, Real Vision, AnalogMadness)
+            - Natural Saree / Nighty / Pavadai Fold Physics
+            - Frosted GlassPrism UI over custom sunset butterfly artwork
+          files: |
+            out/sdai-offline-studio-v1.0.0.apk
+            out/sdai-offline-studio-v1.0.0.apk.sha256

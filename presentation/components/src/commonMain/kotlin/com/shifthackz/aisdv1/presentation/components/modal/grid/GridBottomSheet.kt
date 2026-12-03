@@ -1,0 +1,57 @@
+package com.shifthackz.aisdv1.presentation.components.modal.grid
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.shifthackz.aisdv1.core.model.asUiText
+import com.shifthackz.aisdv1.domain.entity.Grid
+import com.shifthackz.aisdv1.presentation.components.widget.item.GridIcon
+import com.shifthackz.aisdv1.presentation.components.widget.item.SettingsItem
+
+/**
+ * Lists gallery grid densities with a miniature grid and current-selection border.
+ *
+ * @param modifier Layout modifiers for the selection list.
+ * @param currentGrid Grid density currently persisted by the caller.
+ * @param onSelected Reports the chosen grid density; persistence and dismissal remain caller-owned.
+ *
+ * @author Dmitriy Moroz
+ */
+@Composable
+fun GridBottomSheet(
+    modifier: Modifier = Modifier,
+    currentGrid: Grid = Grid.Fixed2,
+    onSelected: (Grid) -> Unit = {},
+) {
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp)
+            .navigationBarsPadding()
+            .padding(bottom = 16.dp),
+    ) {
+        Grid.entries.forEach { grid ->
+            SettingsItem(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(bottom = 8.dp),
+                selected = grid == currentGrid,
+                text = grid.densityLabel().asUiText(),
+                showChevron = false,
+                onClick = { onSelected(grid) },
+                startIconContent = {
+                    GridIcon(
+                        modifier = Modifier.padding(horizontal = 8.dp),
+                        grid = grid,
+                        color = LocalContentColor.current,
+                    )
+                }
+            )
+        }
+    }
+}
