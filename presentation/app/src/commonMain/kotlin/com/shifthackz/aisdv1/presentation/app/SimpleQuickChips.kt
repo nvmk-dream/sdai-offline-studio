@@ -132,20 +132,12 @@ object SimpleQuickChips {
 
     val defaultNegativeChips: List<StudioQuickChip> = listOf(
         StudioQuickChip("Anti-Cut Skirt", "cropped mini saree, tailored short hem, cut-off skirt seam, stiff straight hem"),
-        StudioQuickChip("No Blur", "blurry, out of focus"),
-        StudioQuickChip("Fix Hands", "deformed hands, extra fingers"),
-        StudioQuickChip("Natural Skin", "plastic skin, airbrushed, waxy"),
-        StudioQuickChip("Clean Anatomy", "bad anatomy, distorted body"),
-        StudioQuickChip("No Watermark", "watermark, text, logo"),
-    )
-
-
-    val defaultNegativeChips: List<StudioQuickChip> = listOf(
         StudioQuickChip("Bad Anatomy", "bad anatomy, deformed limbs, distorted proportions"),
         StudioQuickChip("Extra Fingers", "extra fingers, mutated hands, fused fingers"),
         StudioQuickChip("Cartoon / 3D", "cartoon, anime, 3d render, cgi, illustration, painting"),
-        StudioQuickChip("Cut Saree Fix", "cropped mini saree, tailored short hem, cut-off skirt seam, stiff straight hem"),
-        StudioQuickChip("Low Quality", "blurry, lowres, watermark, text, overexposed, plastic skin"),
+        StudioQuickChip("Natural Skin", "plastic skin, airbrushed, waxy"),
+        StudioQuickChip("No Blur", "blurry, lowres, out of focus"),
+        StudioQuickChip("No Watermark", "watermark, text, logo"),
     )
 
     val defaultNegativePreset: String =

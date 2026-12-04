@@ -91,7 +91,7 @@ import com.shifthackz.aisdv1.domain.usecase.gallery.GetAllGalleryIdsUseCase
 import com.shifthackz.aisdv1.domain.usecase.gallery.GetGalleryItemsUseCase
 import com.shifthackz.aisdv1.domain.usecase.generation.ObserveGenerationPerformanceUseCase
 import com.shifthackz.aisdv1.domain.usecase.settings.ConnectToLocalDiffusionUseCase
-import com.shifthackz.aisdv1.presentation.components.model.asString
+import com.shifthackz.aisdv1.core.model.asString
 import com.shifthackz.aisdv1.presentation.components.widget.card.GlassPrismCard
 import com.shifthackz.aisdv1.presentation.components.widget.card.GlassPrismPill
 import com.shifthackz.aisdv1.presentation.components.widget.image.SampledBase64Image
@@ -649,7 +649,7 @@ internal fun SimpleStudioScreen(
                                 verticalArrangement = Arrangement.spacedBy(6.dp),
                             ) {
                                 SimpleQuickChips.defaultNegativeChips.forEach { chip ->
-                                    val active = SimpleQuickChips.containsTag(txtState.negativePrompt, chip.tag)
+                                    val active = SimpleQuickChips.isChipActive(txtState.negativePrompt, chip.tag)
                                     GlassPrismPill(
                                         label = chip.label,
                                         selected = active,
@@ -705,7 +705,7 @@ internal fun SimpleStudioScreen(
                                 modifier = Modifier.fillMaxWidth(),
                             ) {
                                 chips.forEach { chip ->
-                                    val selected = SimpleQuickChips.containsTag(txtState.prompt, chip.tag)
+                                    val selected = SimpleQuickChips.isChipActive(txtState.prompt, chip.tag)
                                     val isCustom = customChipsMap[selectedCategory]
                                         ?.any { it.label == chip.label && it.tag == chip.tag } == true
                                     Row(verticalAlignment = Alignment.CenterVertically) {
